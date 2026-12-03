@@ -25,7 +25,13 @@ export const modulos = [
           { slug: 'cripto', titulo: 'Criptografia e sua matemática', descricao: 'Quatro aulas (prof. Leandro Mundim, Stallings 2015): fundamentos e cifras clássicas, hash e integridade, criptografia simétrica, chave pública e RSA.' },
         ],
       },
-      { slug: 'negocios', titulo: 'Negócios', descricao: '' },
+      {
+        slug: 'negocios', titulo: 'Negócios', descricao: '',
+        eixos: [
+          { slug: 'impacto', titulo: 'Terceiro setor e impacto', descricao: 'Quem mantém uma tecnologia social: Estado, mercado, terceiro setor e negócios sociais.' },
+          { slug: 'inovacao', titulo: 'Economia da inovação', descricao: 'Ciclos econômicos, destruição criativa e a curva de adoção, aplicados a dispositivos assistivos.' },
+        ],
+      },
       { slug: 'ux', titulo: 'Design / UX', descricao: 'Conceitos conectados, decisões de projeto e exercícios para discutir e aplicar.' },
       { slug: 'lideranca', titulo: 'Liderança', descricao: '' },
     ],

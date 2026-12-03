@@ -1,0 +1,480 @@
+<!-- Aula 03 de Negócios, só modo Consulta. Um conceito por seção, em ordem de dependência.
+     Estrutura de cada seção: h2 → p.cs-def → .cs-formula → .cs-uso → .cs-pegadinhas → .cs-ponderada → visuais.
+     Os visuais (desenhos de margem, tabelas, figuras e loops) estão escritos aqui mesmo; não há conteudo.html. -->
+
+<!-- ================= Resumo ================= -->
+<section class="cs" id="encontro" data-grupo="Resumo" data-termos="">
+  <h2>Resumo</h2>
+  <p class="cs-def">A economia se move em ciclos, e a inovação é o motor que, para Schumpeter, rompe cada equilíbrio. Uma inovação só muda alguma coisa quando se espalha, e Rogers mostra que ela se espalha segmento por segmento, reinventando-se no caminho.</p>
+  <aside class="mn" aria-hidden="true"><svg viewBox="0 0 240 150"><text class="tm" x="40" y="12">ciclo</text><path class="s" d="M4 52 C18 22 30 22 42 44 S66 66 78 34" style="fill:none"/><text class="tm" x="122" y="12">destrói, cria</text><rect class="rd" x="96" y="26" width="18" height="30" rx="2" style="opacity:.5"/><path class="s" d="M118 40 H128" marker-end="url(#mnarrow)"/><rect class="gr" x="132" y="18" width="18" height="38" rx="2"/><text class="tm" x="206" y="12">espalha</text><path class="s" d="M168 56 C190 56 196 22 236 20" style="fill:none"/><path class="s" d="M4 82 H236" style="stroke-dasharray:3 3"/><text class="tm" x="120" y="100">HBR · Smith e Schumpeter · Rogers</text><rect class="acf" x="40" y="114" width="160" height="28" rx="6"/><text x="120" y="132">caso Safe Guide → TAPI</text></svg>Três lentes para olhar um mesmo dispositivo.</aside>
+  <ul class="b">
+    <li>Uma expansão começa "jovem", com muita gente desempregada para contratar, e envelhece quando o mercado de trabalho aperta. É na fase velha que crescem os riscos de dentro: inflação e bolhas.</li>
+    <li>Choques de fora (uma pandemia) não dá para prever. Riscos de dentro dá para monitorar: cenários, flexibilidade e resiliência medida como se mede eficiência.</li>
+    <li>Smith já via inovação na divisão do trabalho (a fábrica de alfinetes); Schumpeter a pôs no centro: o empreendedor faz novas combinações, ganha um lucro extra, é copiado, e o antigo é destruído. Isso é a destruição criativa.</li>
+    <li>No Brasil, o artigo do SciELO culpa o custo de capital alto e o título público rendendo cerca de 13% ao ano: o projeto inovador precisa render mais que isso para valer o risco.</li>
+    <li>Rogers: cinco atributos (vantagem relativa, compatibilidade, complexidade, experimentabilidade, observabilidade) explicam de 49% a 87% da variação na adoção. Os adotantes se dividem em 2,5%, 13,5%, 34%, 34% e 16%, e é a conversa entre pares que espalha a adoção.</li>
+    <li>O Safe Guide (colar com sensor ultrassônico que avisa obstáculos acima da cintura a 60 cm) é uma inovação incremental e complementar à bengala; ainda não foi testado com quem vai usar, e isso trava a maioria inicial.</li>
+  </ul>
+  <div class="cs-pegadinhas"><ul class="b">
+    <li>Fase velha da expansão não é sinal de risco por si só. O risco vem da duração, que dá tempo para os desequilíbrios crescerem.</li>
+    <li>Inovação não é invenção. Só vira inovação o que chega ao uso.</li>
+    <li>Em Rogers, não se tenta mudar a pessoa de segmento. Quem muda é o produto, que se reinventa para o próximo segmento.</li>
+    <li>Descrever o caso não é analisar. Cada conceito citado precisa terminar numa decisão ou implicação para o projeto.</li>
+  </ul></div>
+</section>
+
+<!-- ================= Ciclos econômicos ================= -->
+<section class="cs" id="ciclo-economico" data-grupo="Ciclos econômicos" data-termos="ciclo-economico,expansao,recessao,taxa-natural-desemprego,lacuna-desemprego,mercado-trabalho-apertado">
+  <h2>O ciclo de vida de uma expansão</h2>
+  <p class="cs-def">Um <b>ciclo econômico</b> alterna <b>expansão</b> e <b>recessão</b>. O HBR propõe olhar a expansão pelo mercado de trabalho: ela é jovem enquanto sobra gente para contratar e fica velha quando o <b>mercado de trabalho apertado</b> chega.</p>
+  <aside class="mn loop" data-loop="expansao" data-ms="9000" data-still="0.75" aria-hidden="true"><span class="loop-tag">em loop</span><svg></svg>A lacuna cai até zero e a expansão envelhece.</aside>
+  <div class="cs-formula"><div class="formula">lacuna de desemprego = desemprego atual − taxa natural de desemprego</div><ul class="b"><li>A <b>taxa natural de desemprego</b> é o desemprego que sobra com a economia cheia (gente trocando de emprego). O HBR situa o aperto dos EUA perto de 4,5%.</li><li>A <b>lacuna de desemprego</b> positiva diz "ainda há folga"; negativa diz "falta gente".</li></ul></div>
+  <div class="cs-uso"><ul class="b">
+    <li>Exemplo com os números do artigo (fevereiro de 2021): desemprego de 6,3% e aperto perto de 4,5%. Lacuna de cerca de +1,8 ponto (conta nossa): ainda fase jovem.</li>
+    <li>Fase jovem: o desemprego alto da recessão anterior alimenta o crescimento. Contratar é fácil.</li>
+    <li>Fase velha: contratar fica difícil, crescer fica escasso e os desequilíbrios (<a href="#inflacao">inflação</a>, <a href="#bolhas">bolhas</a>) ficam maiores.</li>
+    <li>No gráfico do artigo, as expansões de 1961, 1982, 1991, 2001 e 2009 levam anos para cruzar o zero. A pós-Covid começou com lacuna de quase +10 pontos e despencou: está "parecendo velha ainda jovem". O artigo previa o aperto antes do fim de 2022.</li>
+    <li>Recapitulando: a idade da expansão se lê no desemprego, não no calendário.</li>
+  </ul></div>
+  <div class="cs-pegadinhas"><ul class="b">
+    <li>Chegar à fase velha não é o risco. O risco é a longevidade, que dá tempo para as pressões virarem desequilíbrio, ainda mais quando a política empurra para crescer.</li>
+    <li>Os números são dos Estados Unidos em 2021. Não transporte o 4,5% para o Brasil.</li>
+  </ul></div>
+</section>
+
+<section class="cs" id="longevidade" data-grupo="Ciclos econômicos" data-termos="politica-monetaria,politica-fiscal">
+  <h2>Por que o ciclo pós-Covid tende a ser longo</h2>
+  <p class="cs-def">Três forças juntas tornam a expansão pós-Covid resistente e, por isso, propensa a durar: o peso dos serviços, a <b>política monetária</b> frouxa e a <b>política fiscal</b> agressiva.</p>
+  <aside class="mn" aria-hidden="true"><svg viewBox="0 0 240 130"><rect class="acf" x="10" y="10" width="220" height="22" rx="4"/><text x="120" y="25">expansão longa</text><rect class="bl" x="22" y="40" width="52" height="64" rx="4"/><text class="tm" x="48" y="66">serviços</text><text class="tm" x="48" y="80">estáveis</text><rect class="gr" x="94" y="40" width="52" height="64" rx="4"/><text class="tm" x="120" y="66">juros</text><text class="tm" x="120" y="80">baixos</text><rect class="am" x="166" y="40" width="52" height="64" rx="4"/><text class="tm" x="192" y="66">estímulo</text><text class="tm" x="192" y="80">fiscal</text><text class="tm" x="120" y="122">e, de brinde, mais desequilíbrio</text></svg>Os mesmos pilares que alongam o ciclo alimentam os riscos.</aside>
+  <div class="cs-uso"><ul class="b">
+    <li>Serviços oscilam bem menos que bens físicos. A Covid foi uma recessão de serviços só por causa do isolamento. Exemplo do artigo: o colapso do fracking em 2015 jogou o setor de energia em recessão, mas era pequeno demais para derrubar a expansão.</li>
+    <li>Política monetária: com a inflação baixa e estável, o banco central pode subir juros devagar e manter juros baixos até a inflação passar da meta. Fica menos provável que uma alta de juros encerre o ciclo.</li>
+    <li>Política fiscal: decidida por políticos, tende a prolongar a expansão. O artigo espera uma cultura mais ousada depois dos estímulos da Covid.</li>
+    <li>O preço da longevidade: dois tipos de desequilíbrio, inflação e bolhas.</li>
+  </ul></div>
+  <details class="base" open>
+    <summary><span class="base-tag">Base</span> Banco central e governo, em 3 linhas</summary>
+    <ul class="b">
+      <li>O banco central mexe nos juros. Juro alto encarece o crédito: as pessoas compram menos e os preços sobem menos.</li>
+      <li>O governo mexe no gasto e no imposto. Gastar mais injeta dinheiro na economia.</li>
+      <li>"Frouxa" ou "agressiva" quer dizer que a política está empurrando a economia para crescer.</li>
+    </ul>
+  </details>
+</section>
+
+<section class="cs" id="inflacao" data-grupo="Ciclos econômicos" data-termos="inflacao,inflacao-transitoria,pouso-suave,inflacao-ancorada">
+  <h2>Risco 1: inflação</h2>
+  <p class="cs-def">A <b>inflação</b> é a alta geral dos preços. Uma expansão longa aumenta o risco dela, mas o HBR separa quatro cenários, do inofensivo ao grave.</p>
+  <div class="cs-uso"><ul class="b">
+    <li>O medo de inflação surpreende os autores: nos EUA e em outras economias, ela caiu por mais de 30 anos.</li>
+    <li><b>Inflação transitória</b>: em março e abril de 2021, a inflação anual ia subir porque compara com os meses de preço deprimido de 2020. Some sozinha; o artigo diz que nem conta como risco.</li>
+    <li>Contenção sem recessão: o mercado apertado pressiona preços, o banco central reage e a expansão segue. É o <b>pouso suave</b>.</li>
+    <li>Contenção com recessão: a pressão é forte demais e o aperto dos juros provoca recessão. Plausível, pouco provável.</li>
+    <li>Quebra de regime: a inflação foge do controle e a <b>inflação ancorada</b> deixa de ser. Possível, não plausível no curto prazo: exige anos de aperto ignorado.</li>
+    <li>Risco extra: o mercado conta com juros baixos por anos, então subir rápido pode causar turbulência.</li>
+  </ul></div>
+  <div class="tbl prose"><table>
+    <thead><tr><th>Cenário</th><th>O que acontece</th><th>Avaliação do artigo</th></tr></thead>
+    <tbody>
+      <tr><td>Transitória</td><td>pico pela base de comparação</td><td>não é risco</td></tr>
+      <tr><td>Contenção sem recessão</td><td>juros sobem, a expansão segue</td><td>o desfecho buscado</td></tr>
+      <tr><td>Contenção com recessão</td><td>o aperto encerra o ciclo</td><td>plausível, pouco provável</td></tr>
+      <tr><td>Quebra de regime</td><td>expectativas se perdem</td><td>possível, não plausível no curto prazo</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="cs" id="bolhas" data-grupo="Ciclos econômicos" data-termos="bolha">
+  <h2>Risco 2: bolhas</h2>
+  <p class="cs-def">Uma <b>bolha</b> é um preço que se descola do valor, puxado pela aposta de que vai subir mais. Para o HBR, bolhas são o risco maior: surgem rápido, são difíceis de controlar e encerraram dois dos três ciclos anteriores (ponto-com e imobiliária).</p>
+  <div class="cs-uso"><ul class="b">
+    <li>Quatro formas: valuation (preço alto demais), qualidade, quantidade e velocidade. Nem toda bolha termina mal, e isso dificulta decidir o que fazer.</li>
+    <li>Ciclos longos e apertados, com juros baixos, são terreno fértil.</li>
+    <li>Quatro escalas, da menor para a maior. Acompanhe na figura:</li>
+  </ul></div>
+  <div class="cs-pegadinhas"><ul class="b">
+    <li>Bolha transversal não é sinônimo de desastre: algumas têm base real. O exemplo do artigo é o juro baixo de 2021, que deve continuar historicamente baixo; subir um pouco não precisa ser problema.</li>
+  </ul></div>
+  <figure class="fig" id="fig-bolhas">
+    <div class="fig-head"><span class="fig-title">Figura 1 · Como uma bolha escala</span><div class="fig-tabs"></div></div>
+    <div class="fig-body">
+      <div class="fig-stage"><svg id="bolhas-svg" viewBox="0 0 640 300"></svg></div>
+      <div class="fig-side"><div class="lab">Passo a passo</div><ol class="fig-notes"></ol></div>
+    </div>
+    <div class="fig-ctrl"></div>
+  </figure>
+</section>
+
+<section class="cs" id="choques" data-grupo="Ciclos econômicos" data-termos="choque-exogeno,choque-endogeno,resiliencia,planejamento-cenarios">
+  <h2>Choque de fora, risco de dentro: como se preparar</h2>
+  <p class="cs-def">A Covid foi um <b>choque exógeno</b>: veio de fora e era quase imprevisível. Inflação e bolhas são <b>riscos endógenos</b>: nascem dentro da economia e crescem com o tempo, então dá para vê-los chegar.</p>
+  <aside class="mn" aria-hidden="true"><svg viewBox="0 0 240 130"><rect class="k" x="70" y="20" width="150" height="90" rx="8"/><text class="tm" x="145" y="34">economia</text><path class="s" d="M6 64 H66" marker-end="url(#mnarrow)" style="stroke:var(--red)"/><text class="tm" x="34" y="56">exógeno</text><text class="tm" x="34" y="80">pandemia</text><circle class="am" cx="125" cy="70" r="10"/><circle class="am" cx="175" cy="70" r="24" style="opacity:.7"/><path class="s" d="M137 70 H149" marker-end="url(#mnarrow)"/><text class="tm" x="145" y="124">endógeno: cresce dentro</text></svg>O de fora chega sem aviso; o de dentro cresce à vista.</aside>
+  <div class="cs-uso"><ul class="b">
+    <li>Endógeno não quer dizer previsível na data. Quer dizer monitorável: você não sabe quando, mas vê o tamanho.</li>
+    <li>Cinco ações que o artigo sugere a líderes:
+      <ul class="b">
+        <li>montar monitoramento de risco, análise e <b>planejamento de cenários</b>;</li>
+        <li>manter flexibilidade mesmo ao investir para crescer;</li>
+        <li>fazer testes de estresse nos planos para achar vulnerabilidades escondidas;</li>
+        <li>priorizar, gerir e medir <b>resiliência</b> tão explicitamente quanto eficiência, sendo realista sobre o que uma custa à outra;</li>
+        <li>cultivar abertura para ideias e para uma estratégia contrária à maioria quando for preciso.</li>
+      </ul>
+    </li>
+    <li>Recapitulando: não dá para prever o próximo ciclo, mas dá para conhecer o contorno dele e não ser pego de surpresa.</li>
+  </ul></div>
+  <div class="cs-ponderada"><p>Para o caso: um dispositivo que depende de componentes importados e de crédito vive o ciclo. Diga em que fase ele seria lançado, que risco endógeno o atinge (juros, câmbio) e que ação de resiliência você tomaria. Essa ligação é sua, não do artigo.</p></div>
+</section>
+
+<!-- ================= Inovação: Smith e Schumpeter ================= -->
+<section class="cs" id="inovacao" data-grupo="Inovação e destruição criativa" data-termos="inovacao,invencao,novas-combinacoes,inovacao-incremental,inovacao-radical">
+  <h2>Inovação: do dicionário a Schumpeter</h2>
+  <p class="cs-def">No dicionário, <b>inovação</b> é transformar uma ideia ou <b>invenção</b> em bem ou serviço. Para Joseph Schumpeter (1912), é mais que novidade vendável: é o principal mecanismo pelo qual o capitalismo se desenvolve.</p>
+  <aside class="mn" aria-hidden="true"><svg viewBox="0 0 240 110"><rect class="k" x="4" y="30" width="62" height="34" rx="6"/><text class="tm" x="35" y="51">invenção</text><path class="s" d="M68 47 H84" marker-end="url(#mnarrow)"/><rect class="acf" x="88" y="30" width="64" height="34" rx="6"/><text class="tm" x="120" y="51">inovação</text><path class="s" d="M154 47 H170" marker-end="url(#mnarrow)"/><rect class="gr" x="174" y="30" width="62" height="34" rx="6"/><text class="tm" x="205" y="51">difusão</text><text class="tm" x="35" y="82">ideia</text><text class="tm" x="120" y="82">chega ao uso</text><text class="tm" x="205" y="82">se espalha</text></svg>A invenção só conta quando chega ao uso, e só muda a economia quando se espalha.</aside>
+  <div class="cs-uso"><ul class="b">
+    <li>Exemplo: um protótipo de sensor na bancada é invenção. Quando alguém o vende ou distribui e as pessoas usam, vira inovação. Quando muita gente usa, é <a href="#difusao">difusão</a>.</li>
+    <li>Schumpeter chama de <b>novas combinações</b> o que o <a href="#empreendedor">empreendedor</a> faz. As formas: novos bens, novos métodos de produção ou transporte, novos mercados, novas fontes de insumos e novas formas de organizar a indústria.</li>
+    <li>Repare: todas as formas de concorrência que ele lista têm "novo" no nome. Daí o papel central da inovação.</li>
+    <li><b>Inovação incremental</b> melhora o que existe. <b>Inovação radical</b> (disruptiva) muda o jeito de viver e substitui o antigo. O artigo cita WhatsApp, Google, Uber, Netflix e SpaceX: muitas usaram inovações incrementais existentes para dar um salto.</li>
+    <li>Rogers acrescenta o olhar de quem adota: inovação é o que é percebido como novo pelo público, mesmo que exista há anos em outro lugar.</li>
+  </ul></div>
+  <div class="cs-pegadinhas"><ul class="b">
+    <li>O artigo do SciELO diz, nas limitações, que não distingue com precisão inovação radical e incremental. Se for usar a distinção na análise, justifique com o caso.</li>
+  </ul></div>
+</section>
+
+<section class="cs" id="divisao-trabalho" data-grupo="Inovação e destruição criativa" data-termos="divisao-trabalho,inovacao-processo,progresso-tecnico,funcao-producao,produtividade-media,produtividade-marginal,ciclo-real">
+  <h2>Adam Smith: a divisão do trabalho como inovação de processo</h2>
+  <p class="cs-def">Em "A Riqueza das Nações" (1776), Smith atribui à <b>divisão do trabalho</b> a maior parte do ganho de produtividade. O artigo do SciELO lê isso como <b>inovação de processo</b>: o germe do que Schumpeter chamaria de inovação.</p>
+  <aside class="mn" aria-hidden="true"><svg viewBox="0 0 240 140"><text class="tm st" x="4" y="12">sozinho, sem prática</text><circle class="k" cx="20" cy="34" r="10"/><text class="tm" x="100" y="38">≈ 1 alfinete por dia</text><text class="tm st" x="4" y="70">com divisão (≈ 18 operações)</text><circle class="bl" cx="20" cy="94" r="9"/><circle class="bl" cx="50" cy="94" r="9"/><circle class="bl" cx="80" cy="94" r="9"/><circle class="bl" cx="110" cy="94" r="9"/><circle class="bl" cx="140" cy="94" r="9"/><path class="s" d="M152 94 H170" marker-end="url(#mnarrow)"/><rect class="gr" x="174" y="82" width="62" height="24" rx="4"/><text class="tm" x="205" y="98">muitos</text><text class="tm" x="80" y="124">desenrola · endireita · corta · aponta · afia</text></svg>A fábrica de alfinetes de Smith.</aside>
+  <div class="cs-formula"><div class="formula">antes: f(L) = A·L^α      depois: g(L) = (A + δ)·L^α</div><ul class="b"><li>L é a quantidade de trabalho; A é a tecnologia (A &gt; 0); α fica entre 0 e 1, então cada trabalhador a mais rende um pouco menos que o anterior.</li><li>δ &gt; 0 é o tempo poupado por não trocar de tarefa. Quanto mais tempo poupado, maior δ.</li></ul></div>
+  <div class="cs-uso"><ul class="b">
+    <li>Smith dá três causas da superioridade de um país: a destreza de cada trabalhador, o tempo poupado entre tarefas e as máquinas que encurtam o trabalho. O artigo liga cada uma a uma política: educação, empresas bem organizadas e pesquisa e desenvolvimento.</li>
+    <li>Conta com números pequenos (exemplo nosso): A = 1, α = 0,5, δ = 0,2 e L = 4.
+      <ul class="b">
+        <li>Produção: f(4) = 1 × √4 = 2; g(4) = 1,2 × 2 = 2,4.</li>
+        <li><b>Produtividade média</b> (produção ÷ L): 2 ÷ 4 = 0,5 antes; 2,4 ÷ 4 = 0,6 depois.</li>
+        <li><b>Produtividade marginal</b> (derivada, α·A·L^(α−1)): 0,5 × 1 × 0,5 = 0,25 antes; 0,5 × 1,2 × 0,5 = 0,30 depois.</li>
+      </ul>
+    </li>
+    <li>A Proposição 1 do artigo generaliza: como δ e α são positivos, g(L)/L = f(L)/L + δ·L^(α−1) e g'(L) = f'(L) + δ·α·L^(α−1). As duas produtividades sobem.</li>
+    <li>Deslocar a <b>função de produção</b> para cima é o que Solow chama de <b>progresso técnico</b>. Se muda o processo e o jeito como as pessoas se relacionam, alguns autores falam em progresso tecnológico.</li>
+    <li>O empresário de Smith é racional: só divide o trabalho (e contrata) se a receita esperada passar do custo. Nem toda técnica conhecida é adotada.</li>
+    <li>Ciclos: se a riqueza depende dessas três causas, épocas de muita ou pouca inovação geram mais ou menos consumo e investimento. Como a causa vem só da oferta, o artigo chama isso de <b>ciclos econômicos reais</b> (choques de tecnologia), uma leitura diferente da do <a href="#ciclo-economico">HBR</a>, que olha juros, inflação e bolhas.</li>
+  </ul></div>
+  <div class="cs-pegadinhas"><ul class="b">
+    <li>Divisão do trabalho, em Smith, é inovação de processo, não de produto: o alfinete continua o mesmo.</li>
+    <li>Na divisão, os artesãos treinados foram trocados por trabalhadores menos qualificados e com salário menor. O ganho de produtividade teve esse custo.</li>
+  </ul></div>
+</section>
+
+<section class="cs" id="concorrencia" data-grupo="Inovação e destruição criativa" data-termos="concorrencia-perfeita,custo-marginal,poder-mercado">
+  <h2>Concorrência por preço ou por inovação</h2>
+  <p class="cs-def">Na <b>concorrência perfeita</b>, ninguém mexe no preço. Schumpeter diz que o capitalismo nunca funcionou assim: a concorrência que importa é por coisas novas, e o preço tem papel secundário.</p>
+  <div class="cs-uso"><ul class="b">
+    <li><b>Custo marginal</b> é o custo de uma unidade a mais. Exemplo: 100 peças custam R$ 1.000 e 101 custam R$ 1.008; a 101ª custou R$ 8.</li>
+    <li><b>Poder de mercado</b> é poder cobrar acima desse custo sem perder todos os clientes. Ele cresce com menos concorrentes e mais diferenciação.</li>
+    <li>Na visão de preços, o preço aloca: sobra oferta, o preço cai; falta, o preço sobe (Mankiw).</li>
+    <li>A frase de Schumpeter que o artigo cita, em paráfrase: costuma-se estudar como o capitalismo administra as estruturas que existem, mas o que importa é como ele as cria e destrói.</li>
+  </ul></div>
+  <div class="tbl prose"><table>
+    <thead><tr><th></th><th>Concorrência por preço</th><th>Concorrência por inovação</th></tr></thead>
+    <tbody>
+      <tr><td>Como se ganha</td><td>cobrando menos</td><td>com bem, método, mercado, insumo ou organização novos</td></tr>
+      <tr><td>Visão de tempo</td><td>estática, equilíbrio</td><td>dinâmica, evolução</td></tr>
+      <tr><td>Preço</td><td>mecanismo central</td><td>papel secundário</td></tr>
+      <tr><td>Autor</td><td>teoria neoclássica (Mankiw)</td><td>Schumpeter (1942)</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="cs" id="destruicao-criativa" data-grupo="Inovação e destruição criativa" data-termos="destruicao-criativa,lucro-schumpeteriano,fluxo-circular">
+  <h2>Destruição criativa e o lucro do inovador</h2>
+  <p class="cs-def">A <b>destruição criativa</b> é o processo que revoluciona a economia por dentro, destruindo o antigo e criando o novo. Ela começa quando um inovador rompe o equilíbrio e ganha um lucro acima da média, e termina quando os imitadores diluem esse lucro.</p>
+  <aside class="mn" aria-hidden="true"><svg viewBox="0 0 240 120"><rect class="rd" x="20" y="40" width="70" height="44" rx="6" style="opacity:.55"/><text class="tm" x="55" y="58">orelhão</text><text class="tm" x="55" y="72">lista</text><path class="s" d="M96 62 H130" marker-end="url(#mnarrow)"/><rect class="gr" x="136" y="30" width="90" height="64" rx="6"/><text class="tm" x="181" y="54">celular</text><text class="tm" x="181" y="68">apps</text><text class="tm" x="181" y="80">redes</text><text class="tm" x="120" y="112">DynaTAC (1983) → 30 anos depois</text></svg>Ninguém em 1983 previa o que o celular ia destruir.</aside>
+  <div class="cs-uso"><ul class="b">
+    <li>Antes da inovação, a economia está no <b>fluxo circular</b>: repete a rotina em equilíbrio. Para Schumpeter, desenvolvimento é uma mudança espontânea e descontínua que desloca esse equilíbrio para sempre.</li>
+    <li>O inovador ganha o <b>lucro do empresário schumpeteriano</b> enquanto está sozinho. Depois vêm imitadores, mais contratação e produção, e o lucro se dilui. Os obsoletos saem e há demissões. A figura mostra os passos.</li>
+    <li>Ao baixar o custo médio, o inovador escolhe: baixar o preço no curto prazo para expulsar concorrentes ou manter o preço e embolsar o lucro (para caixa, dividendos ou novos investimentos). Isso vem da parte de Smith no artigo.</li>
+    <li>O produtor puxa a mudança e, se preciso, "educa" o consumidor a desejar coisas novas (propaganda, promoção).</li>
+    <li>Os efeitos levam décadas. O Motorola DynaTAC 8000X, de 1983, deu em chamada de vídeo barata, transporte por app e redes sociais 30 anos depois. Motor a combustão, telefone, lâmpada, avião e penicilina seguiram o mesmo caminho.</li>
+    <li>A parte só se entende pelo todo: uma estratégia de empresa só ganha sentido dentro da "tempestade" da destruição criativa, nunca supondo calmaria.</li>
+  </ul></div>
+  <div class="cs-pegadinhas"><ul class="b">
+    <li>O lucro extra é temporário por definição. Se ele dura, é porque algo impede a imitação (patente, escala, rede, marca), e isso precisa ser explicado.</li>
+    <li>Destruição criativa termina num patamar de bem-estar mais alto, mas a transição tem perdedores: empresas que fecham e gente demitida.</li>
+  </ul></div>
+  <div class="cs-ponderada"><p>Pergunta para o caso: o que o dispositivo destrói ou substitui, e quanto tempo o inovador fica sozinho antes de ser copiado?</p></div>
+  <figure class="fig" id="fig-schumpeter">
+    <div class="fig-head"><span class="fig-title">Figura 2 · O ciclo da inovação em Schumpeter</span><div class="fig-tabs"></div></div>
+    <div class="fig-body">
+      <div class="fig-stage"><svg id="schumpeter-svg" viewBox="0 0 640 300"></svg></div>
+      <div class="fig-side"><div class="lab">Passo a passo</div><ol class="fig-notes"></ol></div>
+    </div>
+    <div class="fig-ctrl"></div>
+  </figure>
+</section>
+
+<section class="cs" id="empreendedor" data-grupo="Inovação e destruição criativa" data-termos="empreendedor">
+  <h2>O empreendedor: quem assume o risco da nova combinação</h2>
+  <p class="cs-def">Para Cantillon, cerca de vinte anos antes de Smith, o <b>empreendedor</b> é quem assume o risco: paga salário certo sem saber se vai vender. Schumpeter vai além: é quem realiza novas combinações, e isso é uma função, não um cargo.</p>
+  <aside class="mn" aria-hidden="true"><svg viewBox="0 0 240 120"><rect class="bl" x="6" y="20" width="90" height="34" rx="6"/><text class="tm" x="51" y="34">trabalhador</text><text class="tm" x="51" y="46">salário certo</text><rect class="am" x="144" y="20" width="90" height="34" rx="6"/><text class="tm" x="189" y="34">empreendedor</text><text class="tm" x="189" y="46">lucro incerto</text><path class="s" d="M140 37 H100" marker-end="url(#mnarrow)"/><text class="tm" x="120" y="14">paga</text><rect class="k" x="144" y="72" width="90" height="30" rx="6"/><text class="tm" x="189" y="91">banqueiro</text><path class="s" d="M189 70 V58" marker-end="url(#mnarrow)"/><text class="tm" x="80" y="92">o único que ele</text><text class="tm" x="80" y="104">precisa convencer</text></svg>O risco fica com quem combina; o crédito vem do banqueiro.</aside>
+  <div class="cs-uso"><ul class="b">
+    <li>Entrepreneur, em francês, é quem assume riscos e começa algo novo.</li>
+    <li>O empreendedor de Schumpeter pode ser o dono do capital, um gerente ou um grupo. Por isso o número de empreendedores numa economia muda o tempo todo.</li>
+    <li>Ele pode ser discreto: muitas vezes o único que precisa convencer é o banqueiro que o financia.</li>
+    <li>Três motivações psicológicas que Schumpeter cita: o sonho de fundar um "reino privado", a vontade de conquistar e vencer pelo próprio sucesso, e a alegria de criar. Em termos econômicos, basta: ele inova quando espera que a receita passe do custo.</li>
+    <li>O artigo conclui que é desejável haver condições institucionais e sociais para que essas habilidades se desenvolvam; Schumpeter não diz como multiplicá-las.</li>
+  </ul></div>
+</section>
+
+<section class="cs" id="barreiras" data-grupo="Inovação e destruição criativa" data-termos="barreira-inovacao,manual-oslo">
+  <h2>Barreiras à inovação</h2>
+  <p class="cs-def">Saber que uma inovação é boa não basta para fazê-la. O artigo separa <b>barreiras à inovação</b> externas à empresa, tiradas do <b>Manual de Oslo</b> (edição da Finep de 1997), e internas, que variam de empresa para empresa.</p>
+  <div class="tbl prose"><table>
+    <thead><tr><th>Externas (Manual de Oslo)</th><th>Internas</th></tr></thead>
+    <tbody>
+      <tr><td>falta de financiamento</td><td>estrutura gerencial rígida</td></tr>
+      <tr><td>falta de demanda ao preço que viabiliza a inovação</td><td>atitude negativa do pessoal com mudanças</td></tr>
+      <tr><td>falta de trabalhador qualificado ao salário viável</td><td>inércia da rotina</td></tr>
+      <tr><td>falta de infraestrutura</td><td>pouca sinergia organizacional</td></tr>
+      <tr><td>falta de conhecimento sobre tecnologia ou mercados</td><td>clima organizacional ruim</td></tr>
+      <tr><td>legislação complexa ou cara; direitos de propriedade frágeis</td><td>limites de gerência e liderança; falhas de comunicação e planejamento</td></tr>
+    </tbody>
+  </table></div>
+  <div class="cs-ponderada"><p>Para o caso, escolha as duas barreiras que mais pesam e diga como o projeto as contornaria. Listar as doze não aprofunda nada.</p></div>
+</section>
+
+<section class="cs" id="brasil" data-grupo="Inovação e destruição criativa" data-termos="custo-capital,spread-bancario,ativo-livre-risco,custo-oportunidade,cultura-empreendedora">
+  <h2>Por que se inova pouco no Brasil, segundo o artigo</h2>
+  <p class="cs-def">Para o artigo do SciELO (2018), há oportunidades e gente com vocação, mas dois freios sufocam o empreendedor brasileiro: o <b>custo de capital</b> alto e um título público que rende muito sem risco. Sem <b>cultura empreendedora</b>, o espírito nem chega a aparecer.</p>
+  <aside class="mn" aria-hidden="true"><svg viewBox="0 0 240 130"><text class="tm st" x="4" y="12">retorno ao ano</text><text class="st" x="4" y="38" style="font-size:11px">Tesouro</text><rect class="bl" x="70" y="28" width="130" height="16" rx="2"/><text x="206" y="40" style="text-anchor:start">13%</text><text class="tm st" x="70" y="58">sem risco</text><text class="st" x="4" y="86" style="font-size:11px">projeto</text><rect class="am" x="70" y="76" width="150" height="16" rx="2"/><text x="226" y="88" style="text-anchor:start">15%</text><text class="tm st" x="70" y="106">pode dar errado</text><text class="tm st" x="4" y="124">2 pontos a mais pelo risco todo</text></svg>Exemplo nosso: o prêmio pelo risco fica pequeno.</aside>
+  <div class="cs-uso"><ul class="b">
+    <li>Por que o capital é caro (Neves et al., 2007): <b>spread bancário</b>, juros de curto prazo altos, câmbio volátil, contratos e preços indexados, logística fraca e insegurança jurídica.</li>
+    <li>O <b>ativo livre de risco</b> (títulos do Tesouro, em média 13% ao ano no texto) é o <b>custo de oportunidade</b> do projeto. Exemplo nosso: R$ 100 mil no Tesouro rendem R$ 13 mil por ano sem risco; um projeto que promete 15% paga só R$ 2 mil a mais por todo o risco de dar errado.</li>
+    <li>Capital barato também não basta. É preciso gente que perceba oportunidades e encare risco, e isso nasce de educação, família e convívio. Cursos de Administração formavam executivos de multinacional; o empreendedorismo só recentemente entrou nas grades.</li>
+    <li>A conclusão do artigo: sem inovação não há investimento, sem investimento não há crescimento; a recessão da época escancara esse problema. Pede políticas públicas para a cultura da inovação.</li>
+  </ul></div>
+  <div class="cs-pegadinhas"><ul class="b">
+    <li>Os 13% são a média que o artigo cita (escrito em 2017). Para uma conta atual, use a taxa do dia e diga a data.</li>
+    <li>O artigo diz que no Brasil "não existe uma cultura favorável" ao empreendedor. É uma tese dos autores, sem dado no texto; cite como opinião deles.</li>
+  </ul></div>
+</section>
+
+<!-- ================= Difusão da inovação ================= -->
+<section class="cs" id="difusao" data-grupo="Difusão da inovação" data-termos="difusao-inovacoes,curva-adocao,curva-s">
+  <h2>Difusão de inovações e a curva de adoção</h2>
+  <p class="cs-def">A <b>difusão de inovações</b>, modelo de Everett Rogers (1962), explica como, por que e em que ritmo uma inovação se espalha. A <b>curva de adoção</b> é o desenho dela: um sino dividido em cinco segmentos.</p>
+  <aside class="mn loop" data-loop="difusao" data-ms="10000" data-still="0.85" aria-hidden="true"><span class="loop-tag">em loop</span><svg></svg>O sino conta quem adota agora; o S, quem já adotou.</aside>
+  <div class="cs-uso"><ul class="b">
+    <li>Três lições do modelo: que qualidades fazem uma inovação se espalhar; a importância das redes entre pares; e as necessidades de cada segmento.</li>
+    <li>Foi testado em mais de 6.000 pesquisas e testes de campo; o site o chama de provavelmente o modelo mais confiável da área.</li>
+    <li>Acumulando o sino, sai a <b>curva em S</b>: 2,5% (inovadores), 16% (até os early adopters), 50% (até a maioria inicial), 84% e 100%.</li>
+    <li>Um dado vale ouro ao lançar algo: a fatia que já adotou. Ela diz qual segmento você vai encontrar a seguir.</li>
+    <li>Tem versões adaptadas, como uma específica para produtos de tecnologia.</li>
+  </ul></div>
+  <div class="cs-pegadinhas"><ul class="b">
+    <li>A curva é arrumada; a adoção real é bagunçada, emocional, cheia de hesitação e de começos falsos.</li>
+    <li>Não dá para marcar o ponto exato de passagem entre segmentos: eles se baseiam em motivações humanas.</li>
+  </ul></div>
+</section>
+
+<section class="cs" id="atributos" data-grupo="Difusão da inovação" data-termos="reinvencao,vantagem-relativa,compatibilidade,complexidade-percebida,experimentabilidade,observabilidade">
+  <h2>Os cinco atributos que aceleram a adoção</h2>
+  <p class="cs-def">Para Rogers, cinco qualidades percebidas explicam de 49% a 87% da variação na adoção de produtos novos. E, no modelo dele, quem muda não é a pessoa: é a inovação, pela <b>reinvenção</b>.</p>
+  <aside class="mn" aria-hidden="true"><svg viewBox="0 0 240 150"><text class="tm st" x="4" y="10">adota mais rápido quando…</text><text class="st" x="4" y="32" style="font-size:11px">vantagem relativa</text><text x="226" y="32" style="fill:var(--green)">↑</text><text class="st" x="4" y="56" style="font-size:11px">compatibilidade</text><text x="226" y="56" style="fill:var(--green)">↑</text><text class="st" x="4" y="80" style="font-size:11px">complexidade</text><text x="226" y="80" style="fill:var(--red)">↓</text><text class="st" x="4" y="104" style="font-size:11px">experimentabilidade</text><text x="226" y="104" style="fill:var(--green)">↑</text><text class="st" x="4" y="128" style="font-size:11px">observabilidade</text><text x="226" y="128" style="fill:var(--green)">↑</text><path class="s" d="M130 22 V136" style="stroke-dasharray:2 3"/><text class="tm" x="180" y="146">49% a 87% da variação</text></svg>Só a complexidade atrapalha quando sobe.</aside>
+  <div class="cs-uso"><ul class="b">
+    <li><b>Vantagem relativa</b>: quanto parece melhor que o jeito atual, medido nos termos de quem usa.</li>
+    <li><b>Compatibilidade</b>: quanto combina com métodos, experiência e práticas que a pessoa já tem.</li>
+    <li><b>Complexidade</b>: quanto parece difícil de entender e usar. O que pede habilidade nova anda mais devagar.</li>
+    <li><b>Experimentabilidade</b>: dá para testar em pequena escala? Testar reduz incerteza e risco.</li>
+    <li><b>Observabilidade</b>: o resultado aparece para os outros? Resultado visível reduz incerteza e faz os vizinhos perguntarem.</li>
+    <li>Reinvenção: o sucesso depende de quanto a inovação evolui para servir pessoas cada vez mais exigentes e avessas a risco. Um jeito é trazer os usuários para redesenhar junto, como nos jogos em que os jogadores ajudam a consertar o produto.</li>
+    <li>Use os cinco para achar onde seu produto é fraco ou onde o negócio parece arriscado demais.</li>
+  </ul></div>
+  <div class="cs-pegadinhas"><ul class="b">
+    <li>Os atributos são percebidos, não técnicos. Um produto simples que parece complicado perde em complexidade.</li>
+    <li>O modelo não tenta persuadir pessoas a mudar. Diz que o produto se reinventa até servir a elas.</li>
+  </ul></div>
+  <div class="cs-ponderada"><p>Na análise, dê a cada atributo uma nota curta (forte, médio, fraco), a evidência do caso que a justifica e a mudança de projeto que a melhoraria.</p></div>
+</section>
+
+<section class="cs" id="segmentos" data-grupo="Difusão da inovação" data-termos="inovadores,early-adopters,maioria-inicial,maioria-tardia,retardatarios">
+  <h2>Cinco segmentos de adotantes</h2>
+  <p class="cs-def">Rogers divide a população em cinco segmentos pela aversão ao risco: <b>inovadores</b>, <b>early adopters</b>, <b>maioria inicial</b>, <b>maioria tardia</b> e <b>retardatários</b>. Cada um tem uma "personalidade" e pede um produto diferente.</p>
+  <div class="tbl prose"><table>
+    <thead><tr><th>Segmento</th><th>Fatia</th><th>O que quer</th></tr></thead>
+    <tbody>
+      <tr><td>Inovadores</td><td>2,5%</td><td>ser o primeiro; a novidade em si. O aval deles mostra que funciona.</td></tr>
+      <tr><td>Early adopters</td><td>13,5%</td><td>uma vantagem grande sobre os pares; testam, acham defeitos e reinventam</td></tr>
+      <tr><td>Maioria inicial</td><td>34%</td><td>produto completo, testado, padronizado, usado por conhecidos; pouco aprendizado e retorno rápido</td></tr>
+      <tr><td>Maioria tardia</td><td>34%</td><td>não ficar para trás; muito suporte e certificação</td></tr>
+      <tr><td>Retardatários</td><td>16%</td><td>o tradicional; só trocam quando o antigo quebra sem conserto</td></tr>
+    </tbody>
+  </table></div>
+  <div class="cs-uso"><ul class="b">
+    <li>Exemplo: um produto com 20% de adoção já passou dos 16% (inovadores e early adopters). O próximo cliente é da maioria inicial, que quer coisa pronta e testada.</li>
+    <li>Ganhar a maioria inicial (um terço do total) é o que dá lucro sustentado. Servir a maioria tardia dá lucro contínuo: a margem cai, mas o custo de vender e o de pesquisa também.</li>
+    <li>Early adopters às vezes adotam com base num artigo científico ou numa notícia bem escrita. O resto da população precisa de garantia de alguém de confiança.</li>
+  </ul></div>
+  <div class="cs-pegadinhas"><ul class="b">
+    <li>Trate os segmentos como fixos: não tente mover pessoas de um para outro. O produto é que evolui para o próximo.</li>
+    <li>A mesma pessoa pode ser early adopter de máquinas e retardatária em outra área. Por isso questionário não identifica early adopter: comportamento passado não prevê o futuro.</li>
+  </ul></div>
+</section>
+
+<section class="cs" id="redes" data-grupo="Difusão da inovação" data-termos="lider-opiniao">
+  <h2>Conversas espalham a adoção</h2>
+  <p class="cs-def">Propaganda espalha informação; conversa espalha adoção. Adotar é correr risco, e a garantia que convence vem de alguém conhecido e de confiança que já adotou.</p>
+  <aside class="mn" aria-hidden="true"><svg viewBox="0 0 240 130"><circle class="acf" cx="120" cy="64" r="16"/><text class="tm" x="120" y="68">líder</text><circle class="gr" cx="50" cy="30" r="10"/><circle class="gr" cx="190" cy="30" r="10"/><circle class="k" cx="40" cy="100" r="10"/><circle class="k" cx="200" cy="100" r="10"/><circle class="k" cx="120" cy="118" r="9"/><path class="s" d="M106 56 L60 34 M134 56 L180 34 M106 72 L50 96 M134 72 L190 96 M120 80 V108" style="stroke-dasharray:3 3"/><rect class="k" x="4" y="54" width="44" height="18" rx="3" style="opacity:.6"/><text class="tm" x="26" y="66">anúncio</text></svg>O anúncio informa; o líder de opinião convence.</aside>
+  <div class="cs-uso"><ul class="b">
+    <li>A garantia de que mudar não vai trazer vergonha, prejuízo ou tempo perdido vem de pares.</li>
+    <li>Early adopters são a exceção: veem o risco como baixo e decidem sozinhos.</li>
+    <li>Da maioria inicial em diante, a conversa cara a cara pesa cada vez mais.</li>
+    <li>Rogers registra, até 2003, oito ensaios controlados (o padrão-ouro de avaliação) em que <b>líderes de opinião</b> mudaram o comportamento do grupo.</li>
+  </ul></div>
+  <div class="cs-ponderada"><p>No caso, diga quem é o líder de opinião do público (um terapeuta, uma associação, um usuário experiente) e como o produto chega até ele.</p></div>
+</section>
+
+<!-- ================= O caso e o projeto ================= -->
+<section class="cs" id="caso-safe-guide" data-grupo="O caso e o projeto" data-termos="deficiencia-visual,obstaculo-suspenso,sensor-ultrassonico,esp8266,vestivel,feedback-tatil,prototipagem-iterativa">
+  <h2>O caso Safe Guide</h2>
+  <p class="cs-def">O Safe Guide é um colar com <b>sensor ultrassônico</b>, um <b>ESP8266</b> e um buzzer que apita quando há um <b>obstáculo suspenso</b> a 60 cm. Foi feito por cinco autores da Fatec Zona Leste e apresentado no 8º EnGeTec, em dezembro de 2025.</p>
+  <aside class="mn" aria-hidden="true"><svg viewBox="0 0 240 150"><text class="tm st" x="4" y="10">SP: 3 milhões com deficiência (7,29%)</text><text class="st" x="4" y="34" style="font-size:11px">visual</text><rect class="acf" x="82" y="24" width="120" height="14" rx="2"/><text x="206" y="35" style="text-anchor:start">40%</text><text class="st" x="4" y="58" style="font-size:11px">motora</text><rect class="bl" x="82" y="48" width="86" height="14" rx="2"/><text x="172" y="59" style="text-anchor:start">28,8%</text><text class="st" x="4" y="82" style="font-size:11px">intelectual</text><rect class="bl" x="82" y="72" width="50" height="14" rx="2"/><text x="136" y="83" style="text-anchor:start">16,7%</text><text class="st" x="4" y="106" style="font-size:11px">auditiva</text><rect class="bl" x="82" y="96" width="43" height="14" rx="2"/><text x="129" y="107" style="text-anchor:start">14,5%</text><text class="tm st" x="4" y="130">visual: 1.203.353 pessoas</text><text class="tm st" x="4" y="144">fonte: Alesp (2021), citada no artigo</text></svg>Em São Paulo, a deficiência visual é a mais comum.</aside>
+  <div class="cs-uso">
+    <ul class="b">
+      <li>O problema: a bengala varre o chão e não detecta o que está acima da cintura (galho, placa, fio). Pessoas com <b>deficiência visual</b> relatam acidentes com essas barreiras (Ramos, 2023, citada no artigo).</li>
+      <li>Deficiência visual, no artigo: baixa visão (leve, moderada ou profunda), próximo à cegueira e cegueira. Não se corrige com óculos.</li>
+      <li>A deficiência aparece como problema "socialmente criado" (o <a href="/m8/negocios/02-negocios-sociais-acessibilidade/consulta#deficiencia">modelo social da aula 02</a>). A LBI garante acessibilidade, mas faltam piso tátil, semáforo sonoro e calçada boa.</li>
+      <li>O sensor mede o tempo do eco (Kumar et al., 2020) e funciona no sol e no escuro (Patel et al., 2024). O ESP8266 foi escolhido por Wi-Fi, consumo baixo (deep sleep, light sleep) e comunidade grande.</li>
+      <li>O referencial defende ergonomia e usabilidade (Norman, 2013): dispositivo desconfortável é rejeitado mesmo se útil. Cita estudos em que o <b>feedback tátil</b> por vibração funciona até em ambiente barulhento.</li>
+      <li>Método: pesquisa bibliográfica (SciELO, Google Acadêmico) e <b>prototipagem iterativa</b>. Testes do próprio grupo levaram a trocar o microcontrolador por um menor; a capa foi impressa em 3D.</li>
+      <li>Resultado declarado: o <b>vestível</b> em forma de colar detecta obstáculos suspensos a 60 cm "de maneira eficiente e precisa". Limites admitidos: ergonomia e calibração dos sensores. Próximo passo: testar em situações reais de mobilidade.</li>
+    </ul>
+    <div class="tbl prose"><table>
+      <thead><tr><th>IBGE (2022), citado no artigo</th><th>Com deficiência</th><th>Sem deficiência</th></tr></thead>
+      <tbody>
+        <tr><td>Participação, homens brancos</td><td>31,4%</td><td>75,7%</td></tr>
+        <tr><td>Participação, mulheres pretas ou pardas</td><td>27,8%</td><td>56,5%</td></tr>
+        <tr><td>Desocupação, mulheres brancas</td><td>12,6%</td><td>8,3%</td></tr>
+        <tr><td>Formalização, homens brancos</td><td>37,7%</td><td>55,0%</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+  <div class="cs-pegadinhas"><ul class="b">
+    <li>O texto diz "a partir de 60 centímetros" na introdução e "na distância de 60 centímetros" nos resultados. Cite 60 cm como a distância testada.</li>
+    <li>Os testes foram feitos pelos próprios integrantes do grupo. O artigo não relata teste com pessoas com deficiência visual nem quantas medições fez.</li>
+    <li>O dispositivo é chamado de IoT e o ESP8266 tem Wi-Fi, mas a função descrita (detectar e apitar) não usa a rede. O texto não diz o que seria enviado, nem para quem.</li>
+    <li>O referencial elogia a vibração; o protótipo avisa com buzzer.</li>
+  </ul></div>
+  <figure class="fig" id="fig-safe">
+    <div class="fig-head"><span class="fig-title">Figura 3 · O que a bengala não vê e quanto tempo os 60 cm dão</span><div class="fig-tabs"></div></div>
+    <div class="fig-body">
+      <div class="fig-stage"><svg id="safe-svg" viewBox="0 0 640 300"></svg></div>
+      <div class="fig-side"><div class="lab">Passo a passo</div><ol class="fig-notes"></ol></div>
+    </div>
+    <div class="fig-ctrl"></div>
+  </figure>
+</section>
+
+<section class="cs" id="caso-analise" data-grupo="O caso e o projeto" data-termos="">
+  <h2>O Safe Guide pelas três lentes</h2>
+  <p class="cs-def">Leitura autoral: aplicar os autoestudos ao caso para chegar a decisões. Cada linha vai do conceito à evidência e da evidência à implicação.</p>
+  <div class="tbl prose"><table>
+    <thead><tr><th>Lente</th><th>Evidência no caso</th><th>Implicação</th></tr></thead>
+    <tbody>
+      <tr><td><a href="#inovacao">Inovação incremental</a></td><td>combina peças conhecidas (sensor, buzzer, colar) para um problema que a bengala não cobre; o próprio artigo o chama de recurso "complementar"</td><td>não destrói a bengala, soma-se a ela: o argumento é a vantagem relativa no espaço acima da cintura</td></tr>
+      <tr><td><a href="#destruicao-criativa">Lucro do inovador</a></td><td>componentes baratos e muito documentados, elogiados no artigo</td><td>fácil de copiar, o lucro extra duraria pouco; a vantagem precisa vir de ergonomia, calibração e validação com usuários</td></tr>
+      <tr><td><a href="#barreiras">Barreiras</a></td><td>protótipo acadêmico, sem preço, canal ou financiamento</td><td>as externas que pesam: financiamento e conhecimento sobre o mercado</td></tr>
+      <tr><td><a href="#atributos">Vantagem relativa</a></td><td>detecta acima da cintura, mas a 60 cm (meio segundo andando, figura 3)</td><td>média: aumentar o alcance ou mostrar que meio segundo basta</td></tr>
+      <tr><td><a href="#atributos">Compatibilidade</a></td><td>usado junto com a bengala, em forma de colar</td><td>forte: não pede abandonar o hábito</td></tr>
+      <tr><td><a href="#atributos">Complexidade</a></td><td>um único apito</td><td>baixa para aprender, mas o apito não diz onde nem o quê</td></tr>
+      <tr><td><a href="#atributos">Experimentabilidade</a></td><td>peças baratas</td><td>emprestar unidades para teste seria fácil (sugestão nossa)</td></tr>
+      <tr><td><a href="#atributos">Observabilidade</a></td><td>o benefício é uma batida que não aconteceu</td><td>fraca: precisa de relatos de pares para convencer</td></tr>
+      <tr><td><a href="#segmentos">Segmentos</a></td><td>só há artigo e protótipo testado pelo grupo</td><td>alcança no máximo early adopters; a maioria inicial quer produto testado e usado por conhecidos</td></tr>
+      <tr><td><a href="#choques">Ciclo</a></td><td>hardware com peças importadas, financiado a crédito</td><td>juros e câmbio do momento entram no plano; flexibilidade de fornecedor é resiliência</td></tr>
+    </tbody>
+  </table></div>
+  <div class="cs-uso"><ul class="b">
+    <li>O ponto que mais trava a adoção: falta o teste com o público. Ele é ao mesmo tempo a reinvenção que Rogers pede, a evidência que a maioria inicial exige e a defesa contra cópia que Schumpeter sugere.</li>
+    <li>Recapitulando: o caso é uma boa invenção, uma inovação incremental ainda não validada e um produto sem plano de difusão.</li>
+  </ul></div>
+</section>
+
+<section class="cs" id="projeto" data-grupo="O caso e o projeto" data-termos="">
+  <h2>Do caso ao dispositivo do projeto</h2>
+  <p class="cs-def">Leitura autoral: as mesmas lentes aplicadas ao dispositivo de luz, som e botão que guia rotinas como se vestir, feito com a Terapia Ocupacional (FOFITO/FMUSP) para pessoas com dificuldade cognitiva e motricidade preservada, de várias idades.</p>
+  <div class="tbl prose"><table>
+    <thead><tr><th>Lente</th><th>Pergunta</th><th>Uma resposta possível</th></tr></thead>
+    <tbody>
+      <tr><td>Destruição criativa</td><td>o que ele substitui?</td><td>lembretes do cuidador, lista em papel, alarme de celular: incremental, muda a rotina do cuidado</td></tr>
+      <tr><td>Vantagem relativa</td><td>melhor para quem, medido como?</td><td>para a pessoa, mais passos feitos sozinha; para o cuidador, menos lembretes</td></tr>
+      <tr><td>Compatibilidade</td><td>cabe na prática atual?</td><td>segue a sequência de passos que a terapeuta já treina</td></tr>
+      <tr><td>Complexidade</td><td>o público consegue usar sem aprender nada novo?</td><td>crítica aqui: um passo por vez, um botão, luz e som juntos</td></tr>
+      <tr><td>Experimentabilidade</td><td>dá para testar antes de comprar?</td><td>empréstimo durante a terapia</td></tr>
+      <tr><td>Observabilidade</td><td>quem vê o resultado?</td><td>a terapeuta vê a rotina completada; registros de uso exigem cuidado com a LGPD</td></tr>
+      <tr><td>Segmentos e redes</td><td>quem adota primeiro e quem convence?</td><td>terapeutas e o serviço parceiro como early adopters e líderes de opinião; famílias como maioria inicial</td></tr>
+      <tr><td>Ciclo e Brasil</td><td>como financiar com juros altos?</td><td>preferir subvenção a empréstimo (veja a <a href="/m8/negocios/02-negocios-sociais-acessibilidade/consulta#produzir">Finep na aula 02</a>) e as <a href="/m8/negocios/01-terceiro-setor/consulta#rotas">rotas da aula 01</a></td></tr>
+    </tbody>
+  </table></div>
+  <div class="cs-pegadinhas"><ul class="b">
+    <li>Não descreva o público pela idade. O recorte do parceiro é a capacidade cognitiva (atenção, memória, sequência).</li>
+    <li>O Safe Guide é um caso de deficiência visual. Ao transferir uma lição, diga o que muda para um público com dificuldade cognitiva.</li>
+  </ul></div>
+</section>
+
+<section class="cs" id="ponderada" data-grupo="O caso e o projeto" data-termos="metodo-caso">
+  <h2>A ponderada: análise de caso</h2>
+  <p class="cs-def">A atividade pede uma <b>análise de caso</b> no estilo Harvard, avaliada por dois critérios: clareza e organização, e profundidade da análise. O enunciado completo não foi conferido aqui; a estrutura abaixo é sugestão autoral.</p>
+  <aside class="mn" aria-hidden="true"><svg viewBox="0 0 240 150"><rect class="k" x="4" y="4" width="200" height="20" rx="4"/><text class="tm" x="104" y="18">1 · contexto e problema</text><rect class="k" x="12" y="28" width="200" height="20" rx="4"/><text class="tm" x="112" y="42">2 · fatos com números</text><rect class="acf" x="20" y="52" width="200" height="20" rx="4"/><text class="tm" x="120" y="66">3 · análise: lente → evidência → e daí</text><rect class="k" x="28" y="76" width="200" height="20" rx="4"/><text class="tm" x="128" y="90">4 · alternativas e recomendação</text><rect class="gr" x="36" y="100" width="200" height="20" rx="4"/><text class="tm" x="136" y="114">5 · benefícios para o projeto</text><rect class="am" x="36" y="124" width="200" height="20" rx="4"/><text class="tm" x="136" y="138">6 · limites dos dados</text></svg>Cada degrau depende do anterior.</aside>
+  <div class="cs-uso"><ul class="b">
+    <li>Clareza e organização: um título por parte, uma ideia por parágrafo, o mesmo termo e o mesmo número do começo ao fim (60 cm é 60 cm em todo o texto) e nada de "isso" sem dizer o quê.</li>
+    <li>Profundidade: o critério pede ir além da descrição e explorar implicações e benefícios do autoestudo para o projeto. Termine cada conceito com "e daí?".
+      <ul class="b">
+        <li>Raso: "O Safe Guide tem baixa complexidade, o que facilita a adoção."</li>
+        <li>Fundo: "Um apito único é fácil de aprender, mas não diz onde está o obstáculo; para nosso público, que tem dificuldade de sequência, isso pede um sinal por passo, e por isso o dispositivo terá luz e som juntos."</li>
+      </ul>
+    </li>
+    <li>Use as três fontes, não só uma: ciclo (HBR), destruição criativa (SciELO) e adoção (Rogers). As tabelas das duas seções anteriores são um ponto de partida.</li>
+    <li>Diga o que os dados não mostram: o caso não testou com usuários; os números do HBR são dos EUA.</li>
+  </ul></div>
+  <div class="cs-pegadinhas"><ul class="b">
+    <li>Resumir o artigo do Safe Guide não é analisar. A banca procura decisões e implicações.</li>
+    <li>Nota autoral não é citação: o que é ideia sua precisa aparecer como sua, separado do que a fonte diz.</li>
+  </ul></div>
+</section>
+
+<section class="cs" id="exercicios" data-grupo="O caso e o projeto" data-termos="">
+  <h2>Exercícios para praticar</h2>
+  <p class="cs-def">Exercícios autorais, não questões do professor. A resposta é uma linha possível, não um gabarito.</p>
+  <div class="cs-uso">
+    <details><summary>1 · Que idade tem a expansão?</summary>
+      <p>Com taxa natural de 4,5%, calcule a lacuna e a fase para desemprego de (a) 6,3%, (b) 4,0%. (c) O que muda para uma empresa que quer contratar 20 técnicos?</p>
+      <details><summary>Uma linha possível de resposta</summary><p>(a) 6,3 − 4,5 = +1,8: fase jovem, há folga. (b) 4,0 − 4,5 = −0,5: fase velha, mercado apertado. (c) Na fase velha, contratar demora e custa mais; planeje salário e prazo maiores.</p></details>
+    </details>
+    <details><summary>2 · A Proposição 1 com outros números</summary>
+      <p>A = 2, α = 0,5, δ = 0,5 e L = 9. Calcule a produção, a produtividade média e a marginal antes e depois.</p>
+      <details><summary>Uma linha possível de resposta</summary><p>√9 = 3. Produção: 2 × 3 = 6 e 2,5 × 3 = 7,5. Média: 6 ÷ 9 ≈ 0,67 e 7,5 ÷ 9 ≈ 0,83. Marginal: 0,5 × 2 ÷ 3 ≈ 0,33 e 0,5 × 2,5 ÷ 3 ≈ 0,42. As duas sobem, como a proposição garante.</p></details>
+    </details>
+    <details><summary>3 · Tesouro ou projeto?</summary>
+      <p>Você tem R$ 50 mil. O Tesouro paga 13% ao ano. Um projeto deve render R$ 7.000 por ano se der certo. Qual o custo de oportunidade e o que você diria a um investidor?</p>
+      <details><summary>Uma linha possível de resposta</summary><p>Custo de oportunidade: 0,13 × 50.000 = R$ 6.500. O projeto paga só R$ 500 a mais pelo risco de dar errado. Ou ele mostra mais retorno, ou busca dinheiro mais barato (subvenção), ou não vale a pena.</p></details>
+    </details>
+    <details><summary>4 · Qual segmento vem agora?</summary>
+      <p>Um aplicativo de acessibilidade tem 12% de adoção no público-alvo. Outro tem 55%. Que segmento cada um encontra a seguir e o que ele pede?</p>
+      <details><summary>Uma linha possível de resposta</summary><p>12% está entre 2,5% e 16%: ainda nos early adopters, que querem vantagem e toleram defeitos. 55% passou de 50%: entra na maioria tardia, que quer suporte e certificação.</p></details>
+    </details>
+    <details><summary>5 · Classifique a bolha</summary>
+      <p>(a) Beanie Babies, de US$ 5 a mais de US$ 1.000 no mercado de revenda. (b) A bolha ponto-com dos anos 1990. (c) As ações dos anos 1920.</p>
+      <details><summary>Uma linha possível de resposta</summary><p>(a) De produto: estrago restrito a quem estava nesse mercado (preço 200 vezes maior). (b) Encerrou a expansão dos anos 1990. (c) Sistêmica: quebrou o regime e levou à Grande Depressão.</p></details>
+    </details>
+    <details><summary>6 · Quanto aviso dá o Safe Guide?</summary>
+      <p>Suponha que a pessoa ande a 1,2 m/s (suposição nossa). (a) Quanto tempo de aviso dão 60 cm? (b) Que alcance daria 1,5 s? (c) Quanto tempo o eco leva para ir e voltar nesse alcance, com o som a 343 m/s?</p>
+      <details><summary>Uma linha possível de resposta</summary><p>(a) 0,6 ÷ 1,2 = 0,5 s. (b) 1,2 × 1,5 = 1,8 m. (c) 2 × 1,8 ÷ 343 ≈ 0,0105 s, cerca de 10 ms: o sensor responde rápido; o gargalo é o alcance, não a medição.</p></details>
+    </details>
+    <details><summary>7 · De raso a fundo</summary>
+      <p>Reescreva com profundidade: "O dispositivo do projeto tem vantagem relativa."</p>
+      <details><summary>Uma linha possível de resposta</summary><p>"Para o cuidador, a vantagem relativa é deixar de repetir cada passo da rotina; só que ela é pouco observável, então o projeto precisa registrar as rotinas completadas e mostrar à terapeuta, que é quem convence as famílias."</p></details>
+    </details>
+  </div>
+  <div class="cs-pegadinhas">Uma boa resposta liga um número a uma decisão e diz o que o número não mede.</div>
+</section>

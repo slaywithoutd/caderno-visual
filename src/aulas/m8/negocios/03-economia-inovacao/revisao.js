@@ -1,0 +1,31 @@
+export const cartoes = [
+  ['Como o HBR divide uma expansão?', 'Pelo mercado de trabalho. Fase jovem: o desemprego alto da recessão anterior alimenta o crescimento. Fase velha: o mercado está apertado, contratar é difícil e inflação e bolhas crescem.', 'ciclo-economico'],
+  ['O que é a lacuna de desemprego?', 'Desemprego atual menos a taxa natural de desemprego. Positiva, há folga (fase jovem); negativa, falta gente (fase velha).', 'ciclo-economico'],
+  ['Quais três forças tornam o ciclo pós-Covid propenso a durar?', 'O peso dos serviços (menos voláteis que bens), a política monetária frouxa e a política fiscal agressiva.', 'longevidade'],
+  ['Quais os quatro cenários de inflação do HBR?', 'Transitória (não é risco), contenção sem recessão (pouso suave), contenção com recessão (plausível, pouco provável) e quebra de regime (possível, não plausível no curto prazo).', 'inflacao'],
+  ['Quais as quatro escalas de bolha do HBR?', 'De produto (Beanie Babies), transversal, que encerra o ciclo (ponto-com, imobiliária) e sistêmica (anos 1920 e Grande Depressão).', 'bolhas'],
+  ['Qual a diferença entre choque exógeno e risco endógeno?', 'O exógeno vem de fora e é quase imprevisível (a Covid). O endógeno nasce dentro da economia e cresce com o tempo (inflação, bolhas), então dá para monitorar.', 'choques'],
+  ['O que é inovação para Schumpeter?', 'O principal mecanismo de desenvolvimento do capitalismo: novas combinações (bens, métodos, mercados, insumos, organização) que rompem o equilíbrio.', 'inovacao'],
+  ['Por que a divisão do trabalho de Smith é inovação?', 'É inovação de processo: aumenta a produtividade média e a marginal sem mudar o produto (fábrica de alfinetes, cerca de 18 operações).', 'divisao-trabalho'],
+  ['O que é destruição criativa?', 'O processo que revoluciona a economia por dentro: o inovador ganha lucro extra, é imitado, o lucro se dilui, os obsoletos saem e a economia chega a um equilíbrio num patamar superior.', 'destruicao-criativa'],
+  ['Quem é o empreendedor em Cantillon e em Schumpeter?', 'Cantillon: quem assume o risco de produzir sem saber se vende. Schumpeter: quem realiza novas combinações; é uma função, não um cargo.', 'empreendedor'],
+  ['Por que, segundo o artigo do SciELO, se inova pouco no Brasil?', 'Custo de capital alto, título público rendendo cerca de 13% ao ano sem risco (custo de oportunidade) e falta de cultura empreendedora.', 'brasil'],
+  ['Quais os cinco atributos de Rogers?', 'Vantagem relativa, compatibilidade, complexidade, experimentabilidade e observabilidade. Explicam de 49% a 87% da variação na adoção.', 'atributos'],
+  ['Quais os cinco segmentos de adotantes e suas fatias?', 'Inovadores 2,5%, early adopters 13,5%, maioria inicial 34%, maioria tardia 34% e retardatários 16%.', 'segmentos'],
+  ['O que espalha a adoção, segundo Rogers?', 'A conversa entre pares de confiança. Propaganda espalha informação; líderes de opinião convencem.', 'redes'],
+];
+
+export const cola = [
+  ['Lacuna de desemprego', 'desemprego − taxa natural; > 0 jovem, < 0 velha', 'ciclo-economico'],
+  ['Longevidade pós-Covid', 'serviços + juros baixos + estímulo fiscal', 'longevidade'],
+  ['Inflação', 'transitória · pouso suave · com recessão · quebra de regime', 'inflacao'],
+  ['Bolhas', 'produto → transversal → encerra ciclo → sistêmica', 'bolhas'],
+  ['Preparar-se', 'cenários, flexibilidade, teste de estresse, medir resiliência, abertura', 'choques'],
+  ['Novas combinações', 'bem, método, mercado, insumo, organização', 'inovacao'],
+  ['Proposição 1', 'g(L) = (A + δ)L^α: média e marginal sobem', 'divisao-trabalho'],
+  ['Destruição criativa', 'inova → lucro extra → imitadores → dilui → patamar superior', 'destruicao-criativa'],
+  ['Brasil', 'custo de capital + Tesouro a 13% + pouca cultura empreendedora', 'brasil'],
+  ['Rogers', 'vantagem, compatibilidade, complexidade, experimentação, observação', 'atributos'],
+  ['Segmentos', '2,5 · 13,5 · 34 · 34 · 16 (%)', 'segmentos'],
+  ['Safe Guide', 'colar ultrassônico, obstáculo suspenso a 60 cm, sem teste com usuários', 'caso-safe-guide'],
+];

@@ -1,0 +1,52 @@
+{
+  "numero": "03",
+  "data": "2026-12-03",
+  "titulo": "Economia da inovação: ciclos, destruição criativa e a curva de adoção",
+  "tema": "Economia da inovação",
+  "modos": [
+    "consulta"
+  ],
+  "resumo": "Como a economia se move em ciclos e que riscos crescem dentro deles, por que Schumpeter chama a inovação de destruição criativa, como uma novidade se espalha pela curva de Rogers e o que isso diz sobre o Safe Guide e o dispositivo do projeto.",
+  "topicos": [
+    "Ciclo de vida de uma expansão: fase jovem e fase velha",
+    "Riscos do ciclo: inflação e bolhas",
+    "Inovação em Smith e em Schumpeter",
+    "Destruição criativa e o lucro do inovador",
+    "Empreendedor, barreiras e o custo de capital no Brasil",
+    "Difusão de inovações: atributos e segmentos de adotantes",
+    "O caso Safe Guide pelas três lentes",
+    "Aplicação ao dispositivo do projeto e à ponderada"
+  ],
+  "secoes": [],
+  "fontes": [
+    {
+      "tipo": "Artigo",
+      "titulo": "Carlsson-Szlezak, Swartz e Reeves · Preparing for the Next Macroeconomic Cycle and Its Risks · Harvard Business Review (12/02/2021)",
+      "url": "https://hbr.org/2021/02/preparing-for-the-next-macroeconomic-cycle-and-its-risks",
+      "secao": "ciclo-economico",
+      "nota": "Texto lido por inteiro no navegador, com o gráfico da lacuna de desemprego conferido na imagem."
+    },
+    {
+      "tipo": "Artigo",
+      "titulo": "Paiva, Cunha, Souza Junior e Constantino · Inovação e os efeitos sobre a dinâmica de mercado: uma síntese teórica de Smith e Schumpeter · Interações, v. 19, n. 1 (2018)",
+      "url": "https://www.scielo.br/j/inter/a/DVkwShDFG99PSxN3tjrndcq/?lang=pt",
+      "secao": "destruicao-criativa",
+      "nota": "Texto integral da página do SciELO lido por inteiro, inclusive a Proposição 1. Licença CC BY."
+    },
+    {
+      "tipo": "Página",
+      "titulo": "High-Tech Strategies · The Innovation-Adoption Curve: adopter-segment profiles",
+      "url": "https://www.hightechstrategies.com/methods/technology-adoption-lifecycle/innovation-adoption-curve/",
+      "secao": "difusao",
+      "nota": "Texto lido por inteiro; o gráfico da curva (percentuais dos segmentos) conferido na imagem. O vídeo incorporado na página não foi assistido."
+    },
+    {
+      "tipo": "Artigo",
+      "titulo": "Almeida, Sousa, Ramos, Oliveira e Lima · Safe Guide: dispositivo para auxiliar deficientes visuais com obstáculos suspensos · Fatec Zona Leste em Revista, v. 3, n. 2 (2026), 8º EnGeTec",
+      "url": "https://doi.org/10.5281/zenodo.19830323",
+      "secao": "caso-safe-guide",
+      "nota": "PDF de 11 páginas enviado pela dona, lido por inteiro; as cinco figuras conferidas na imagem."
+    }
+  ],
+  "observacao": "O enunciado completo da ponderada não foi conferido: só os dois critérios de avaliação (clareza e organização; profundidade da análise). A seção da ponderada, a análise do Safe Guide pelas três lentes, a aplicação ao projeto e os exercícios são autorais e não são do professor. Contas marcadas como nossas usam suposições declaradas no próprio texto. Os números do HBR são dos Estados Unidos em fevereiro de 2021."
+}

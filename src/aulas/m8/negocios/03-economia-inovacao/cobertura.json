@@ -1,96 +1,1179 @@
 {
- "aula": "m8/negocios/03-economia-inovacao",
- "data": "2026-12-03",
- "criterio": "Conferência das três leituras indicadas (HBR, SciELO e High-Tech Strategies) e do artigo do Safe Guide enviado em PDF, bloco por bloco (páginas web) e página por página (PDF), com destinos verificáveis. Sem slides do encontro e sem o enunciado completo da ponderada; só os dois critérios de avaliação foram recebidos.",
- "fontes": [
-  {
-   "id": "hbr-2021-ciclo",
-   "url": "https://hbr.org/2021/02/preparing-for-the-next-macroeconomic-cycle-and-its-risks",
-   "escopo": "Carlsson-Szlezak, Swartz e Reeves, Preparing for the Next Macroeconomic Cycle and Its Risks, Harvard Business Review, 12/02/2021. Unidades = 12 blocos do texto (parágrafos e listas), na ordem.",
-   "acesso": "integral",
-   "metodo": "Texto lido no navegador, incluindo as listas (extraídas do DOM). Gráfico 'The Life Cycle of an Economic Expansion' conferido na imagem: lacuna de desemprego por expansão (1961, 1982, 1991, 2001, 2009, 2020), fase jovem acima de zero e velha abaixo.",
-   "totalUnidades": 12,
-   "unidades": [
-    { "paginas": [1], "assunto": "Introdução: horizontes encurtados pela pandemia e o próximo ciclo inteiro", "antes": "conteudo-novo-da-aula", "justificativa": "Contexto integrado à seção do ciclo.", "consulta": ["ciclo-economico"], "evidencias": ["expansao"] },
-    { "paginas": [2], "assunto": "Ciclo de vida da expansão: fase jovem e velha pelo mercado de trabalho", "antes": "conteudo-novo-da-aula", "justificativa": "Conceito central da seção.", "consulta": ["ciclo-economico"], "evidencias": ["fase jovem", "fase velha"] },
-    { "paginas": [3], "assunto": "Pós-Covid parece velho ainda jovem; 4,5% e 6,3%; gráfico da lacuna", "antes": "conteudo-novo-da-aula", "justificativa": "Números e gráfico usados no exemplo e no loop.", "consulta": ["ciclo-economico"], "evidencias": ["4,5%", "6,3%", "1961"] },
-    { "paginas": [4], "assunto": "A fase velha não é risco em si; o risco vem da longevidade", "antes": "conteudo-novo-da-aula", "justificativa": "Pegadinha da seção.", "consulta": ["ciclo-economico"], "evidencias": ["longevidade"] },
-    { "paginas": [5], "assunto": "Três motores da longevidade: serviços, política monetária e fiscal; fracking 2015", "antes": "conteudo-novo-da-aula", "justificativa": "Seção própria.", "consulta": ["longevidade"], "evidencias": ["fracking", "politica fiscal"] },
-    { "paginas": [6], "assunto": "Riscos de inflação: queda de 30 anos e quatro cenários", "antes": "conteudo-novo-da-aula", "justificativa": "Seção própria com tabela.", "consulta": ["inflacao"], "evidencias": ["30 anos", "pouso suave", "quebra de regime"] },
-    { "paginas": [7], "assunto": "Risco de gerir as expectativas de juros baixos", "antes": "conteudo-novo-da-aula", "justificativa": "Bullet da seção de inflação.", "consulta": ["inflacao"], "evidencias": ["turbulencia"] },
-    { "paginas": [8], "assunto": "Bolhas: risco maior, quatro formas, encerraram dois de três ciclos", "antes": "conteudo-novo-da-aula", "justificativa": "Definição e formas na seção de bolhas.", "consulta": ["bolhas"], "evidencias": ["valuation", "dois dos tres ciclos"] },
-    { "paginas": [9], "assunto": "Quatro escalas de bolha com exemplos", "antes": "conteudo-novo-da-aula", "justificativa": "Figura 1 e pegadinha; a figura cita os exemplos pelo JS.", "consulta": ["bolhas"], "evidencias": ["juro baixo de 2021"] },
-    { "paginas": [10], "assunto": "Choque exógeno × riscos endógenos", "antes": "conteudo-novo-da-aula", "justificativa": "Seção própria.", "consulta": ["choques"], "evidencias": ["exogeno", "endogenos"] },
-    { "paginas": [11], "assunto": "Cinco ações para líderes", "antes": "conteudo-novo-da-aula", "justificativa": "Lista na seção de choques.", "consulta": ["choques"], "evidencias": ["testes de estresse", "estrategia contraria"] },
-    { "paginas": [12], "assunto": "Conclusão: contornos do próximo ciclo", "antes": "conteudo-novo-da-aula", "justificativa": "Recapitulação da seção.", "consulta": ["choques"], "evidencias": ["contorno"] }
-   ]
-  },
-  {
-   "id": "scielo-2018-smith-schumpeter",
-   "url": "https://www.scielo.br/j/inter/a/DVkwShDFG99PSxN3tjrndcq/?lang=pt",
-   "escopo": "Paiva, Cunha, Souza Junior e Constantino, Inovação e os efeitos sobre a dinâmica de mercado: uma síntese teórica de Smith e Schumpeter, Interações 19(1), 2018. Unidades = 17 blocos do texto integral (resumo, seções 1 a 6), na ordem.",
-   "acesso": "integral",
-   "metodo": "Texto integral da página do SciELO lido no navegador, incluindo as fórmulas da Proposição 1 (extraídas em MathML e reconferidas na conta). As referências não foram verificadas uma a uma.",
-   "totalUnidades": 17,
-   "unidades": [
-    { "paginas": [1], "assunto": "Resumo: inovação e empresário em Smith e Schumpeter", "antes": "conteudo-novo-da-aula", "justificativa": "Estrutural; a ordem das seções segue o artigo.", "consulta": ["inovacao"], "evidencias": ["schumpeter"] },
-    { "paginas": [2], "assunto": "Introdução: definição de dicionário e objetivo", "antes": "conteudo-novo-da-aula", "justificativa": "Definição em duas camadas.", "consulta": ["inovacao"], "evidencias": ["dicionario"] },
-    { "paginas": [3], "assunto": "Panorama: Schumpeter 1912, Cantillon, lucro do empresário, destruição criativa", "antes": "conteudo-novo-da-aula", "justificativa": "Dividido entre a definição, o empreendedor e a destruição criativa.", "consulta": ["inovacao", "empreendedor", "destruicao-criativa"], "evidencias": ["1912", "cantillon", "lucro do empresario schumpeteriano"] },
-    { "paginas": [4], "assunto": "Concorrência perfeita, custo marginal, competição via preços e a crítica de Schumpeter", "antes": "conteudo-novo-da-aula", "justificativa": "Seção própria com tabela.", "consulta": ["concorrencia"], "evidencias": ["concorrencia perfeita", "custo marginal", "mankiw"] },
-    { "paginas": [5], "assunto": "Smith: divisão do trabalho, progresso técnico, empresário racional, três causas", "antes": "conteudo-novo-da-aula", "justificativa": "Seção própria.", "consulta": ["divisao-trabalho"], "evidencias": ["1776", "solow", "tres causas"] },
-    { "paginas": [6], "assunto": "Inovação nas três causas; ciclos econômicos reais", "antes": "conteudo-novo-da-aula", "justificativa": "Bullet de ciclos reais.", "consulta": ["divisao-trabalho"], "evidencias": ["ciclos economicos reais"] },
-    { "paginas": [7], "assunto": "Proposição 1: produtividade média e marginal sobem", "antes": "conteudo-novo-da-aula", "justificativa": "Fórmula, exemplo numérico e exercício 2.", "consulta": ["divisao-trabalho", "exercicios"], "evidencias": ["proposicao 1", "(a + δ)"] },
-    { "paginas": [8], "assunto": "Fábrica de alfinetes, 18 operações; troca de artesãos por não qualificados", "antes": "conteudo-novo-da-aula", "justificativa": "Desenho de margem e pegadinha.", "consulta": ["divisao-trabalho"], "evidencias": ["alfinetes", "18 operacoes"] },
-    { "paginas": [9], "assunto": "Barreiras externas (Manual de Oslo) e internas", "antes": "conteudo-novo-da-aula", "justificativa": "Seção própria com tabela.", "consulta": ["barreiras"], "evidencias": ["manual de oslo", "inercia da rotina"] },
-    { "paginas": [10], "assunto": "Estratégia após reduzir o custo: baixar preço ou manter e lucrar", "antes": "conteudo-novo-da-aula", "justificativa": "Bullet na destruição criativa, por ser o uso do lucro extra.", "consulta": ["destruicao-criativa"], "evidencias": ["expulsar concorrentes"] },
-    { "paginas": [11], "assunto": "Schumpeter: desenvolvimento descontínuo, fluxo circular, produtor educa o consumidor", "antes": "conteudo-novo-da-aula", "justificativa": "Integrado à destruição criativa.", "consulta": ["destruicao-criativa"], "evidencias": ["fluxo circular", "educa"] },
-    { "paginas": [12], "assunto": "Destruição criadora, novas combinações e a entrada de imitadores", "antes": "conteudo-novo-da-aula", "justificativa": "Definição e Figura 2; novas combinações na seção de inovação.", "consulta": ["destruicao-criativa", "inovacao"], "evidencias": ["imitadores", "novos mercados"] },
-    { "paginas": [13], "assunto": "Efeitos por décadas (DynaTAC 1983) e a parte vista pelo todo", "antes": "conteudo-novo-da-aula", "justificativa": "Desenho de margem e bullets.", "consulta": ["destruicao-criativa"], "evidencias": ["dynatac", "tempestade"] },
-    { "paginas": [14], "assunto": "Empreendedor: exemplos de inovação, banqueiro, motivações, função", "antes": "conteudo-novo-da-aula", "justificativa": "Seção própria; exemplos de empresas na seção de inovação.", "consulta": ["empreendedor", "inovacao"], "evidencias": ["banqueiro", "reino privado", "netflix"] },
-    { "paginas": [15], "assunto": "Brasil: custo de capital, títulos públicos a 13% ao ano", "antes": "conteudo-novo-da-aula", "justificativa": "Seção própria e exercício 3.", "consulta": ["brasil"], "evidencias": ["spread bancario", "13%"] },
-    { "paginas": [16], "assunto": "Cultura empreendedora, escola e cursos de Administração", "antes": "conteudo-novo-da-aula", "justificativa": "Bullet da seção Brasil.", "consulta": ["brasil"], "evidencias": ["administracao"] },
-    { "paginas": [17], "assunto": "Conclusão e limitações (sem distinguir radical e incremental)", "antes": "conteudo-novo-da-aula", "justificativa": "Conclusão na seção Brasil; limitação como pegadinha na seção de inovação.", "consulta": ["brasil", "inovacao"], "evidencias": ["recessao", "nas limitacoes"] }
-   ]
-  },
-  {
-   "id": "hightech-rogers-curva",
-   "url": "https://www.hightechstrategies.com/methods/technology-adoption-lifecycle/innovation-adoption-curve/",
-   "escopo": "High-Tech Strategies, The Innovation-Adoption Curve: adopter-segment profiles. Unidades = 11 blocos do texto, na ordem; o vídeo incorporado fica fora.",
-   "acesso": "integral",
-   "metodo": "Texto lido no navegador. Gráfico da curva (2,5 · 13,5 · 34 · 34 · 16% e curva acumulada) conferido na imagem. O vídeo do Vimeo incorporado na página não foi assistido.",
-   "totalUnidades": 11,
-   "unidades": [
-    { "paginas": [1], "assunto": "Rogers 1962; inovação percebida como nova", "antes": "conteudo-novo-da-aula", "justificativa": "Definição na seção de difusão e na de inovação.", "consulta": ["difusao", "inovacao"], "evidencias": ["1962", "percebido como novo"] },
-    { "paginas": [2], "assunto": "Três lições, mais de 6.000 pesquisas, adaptações para tecnologia", "antes": "conteudo-novo-da-aula", "justificativa": "Bullets da seção de difusão.", "consulta": ["difusao"], "evidencias": ["6.000", "tecnologia"] },
-    { "paginas": [3], "assunto": "Quem muda é a inovação, não a pessoa", "antes": "conteudo-novo-da-aula", "justificativa": "Definição de reinvenção.", "consulta": ["atributos"], "evidencias": ["quem muda nao e a pessoa"] },
-    { "paginas": [4], "assunto": "Cinco qualidades: vantagem relativa, compatibilidade, complexidade, experimentabilidade, observabilidade", "antes": "conteudo-novo-da-aula", "justificativa": "Seção própria.", "consulta": ["atributos"], "evidencias": ["vantagem relativa", "observabilidade"] },
-    { "paginas": [5], "assunto": "49% a 87% da variação; usar para achar fraquezas", "antes": "conteudo-novo-da-aula", "justificativa": "Definição e bullet final.", "consulta": ["atributos"], "evidencias": ["49% a 87%"] },
-    { "paginas": [6], "assunto": "Reinvenção com usuários (exemplo dos jogos)", "antes": "conteudo-novo-da-aula", "justificativa": "Bullet da seção de atributos.", "consulta": ["atributos"], "evidencias": ["jogos"] },
-    { "paginas": [7], "assunto": "Redes entre pares, exceção dos early adopters, oito ensaios com líderes de opinião", "antes": "conteudo-novo-da-aula", "justificativa": "Seção própria; artigo como gatilho na seção de segmentos.", "consulta": ["redes", "segmentos"], "evidencias": ["oito ensaios", "artigo cientifico"] },
-    { "paginas": [8], "assunto": "Cinco segmentos, estáticos", "antes": "conteudo-novo-da-aula", "justificativa": "Definição e pegadinha.", "consulta": ["segmentos"], "evidencias": ["fixos"] },
-    { "paginas": [9], "assunto": "Perfil de cada segmento", "antes": "conteudo-novo-da-aula", "justificativa": "Tabela da seção.", "consulta": ["segmentos"], "evidencias": ["certificacao", "lucro sustentado"] },
-    { "paginas": [10], "assunto": "Transição imprecisa; adoção real bagunçada e emocional", "antes": "conteudo-novo-da-aula", "justificativa": "Pegadinhas da seção de difusão.", "consulta": ["difusao"], "evidencias": ["baguncada"] },
-    { "paginas": [11], "assunto": "Saber a fatia já adotada; a mesma pessoa varia por área; questionário não identifica", "antes": "conteudo-novo-da-aula", "justificativa": "Bullets e pegadinha.", "consulta": ["difusao", "segmentos"], "evidencias": ["fatia que ja adotou", "questionario"] }
-   ]
-  },
-  {
-   "id": "safe-guide-2026",
-   "url": "https://doi.org/10.5281/zenodo.19830323",
-   "escopo": "Almeida, Sousa, Ramos, Oliveira e Lima, Safe Guide: dispositivo para auxiliar deficientes visuais com obstáculos suspensos, Fatec Zona Leste em Revista v. 3, n. 2, e321345, 2026 (8º EnGeTec). 11 páginas do PDF enviado pela dona.",
-   "acesso": "integral",
-   "metodo": "Texto das 11 páginas extraído (pdftotext) e lido; figuras 1 a 5 extraídas e conferidas na imagem (Figura 1 IBGE, Figura 2 Alesp, Figura 3 foto, Figuras 4 e 5 fotos do protótipo). Divergências da fonte: 'a partir de 60 cm' (p. 2) × 'na distância de 60 cm' (p. 7), sinalizada; nomes citados no texto diferem das referências (Lin, Leen e Chiang × Lin, Lee e Chiang; Negrini × Negrine), não usados na aula.",
-   "totalUnidades": 11,
-   "unidades": [
-    { "paginas": [1], "assunto": "Resumo, autores, evento e palavras-chave", "antes": "conteudo-novo-da-aula", "justificativa": "Definição da seção do caso.", "consulta": ["caso-safe-guide"], "evidencias": ["engetec", "fatec zona leste"] },
-    { "paginas": [2], "assunto": "Introdução: deficiência socialmente criada, Figura 1 (IBGE), obstáculos de Riazi e Manduchi", "antes": "conteudo-novo-da-aula", "justificativa": "Tabela do IBGE e bullet do modelo social.", "consulta": ["caso-safe-guide"], "evidencias": ["socialmente criado", "31,4%"] },
-    { "paginas": [3], "assunto": "Bengala, alertas vibratórios, wearables; o Safe Guide (ESP8266, ultrassônico, buzzer, 60 cm); definição de deficiência visual", "antes": "conteudo-novo-da-aula", "justificativa": "Definição e bullets.", "consulta": ["caso-safe-guide"], "evidencias": ["buzzer", "baixa visao"] },
-    { "paginas": [4], "assunto": "Figura 2 (Alesp), bengala abaixo da cintura, LBI e descompasso com a prática", "antes": "conteudo-novo-da-aula", "justificativa": "Desenho de margem e bullets.", "consulta": ["caso-safe-guide"], "evidencias": ["1.203.353", "piso tatil"] },
-    { "paginas": [5], "assunto": "Wearables com visão computacional; sensores e eco; aprendizado de máquina; luz", "antes": "conteudo-novo-da-aula", "justificativa": "Bullet do sensor; visão computacional e aprendizado de máquina ficam fora por não mudarem a análise.", "consulta": ["caso-safe-guide"], "evidencias": ["tempo do eco", "no sol e no escuro"] },
-    { "paginas": [6], "assunto": "ESP8266: comunidade, nuvem, deep sleep; ergonomia, usabilidade, feedback tátil; método bibliográfico", "antes": "conteudo-novo-da-aula", "justificativa": "Bullets do caso.", "consulta": ["caso-safe-guide"], "evidencias": ["deep sleep", "norman", "pesquisa bibliografica"] },
-    { "paginas": [7], "assunto": "Prototipagem iterativa, troca do microcontrolador, Figura 4, capa em impressão 3D, resultados a 60 cm", "antes": "conteudo-novo-da-aula", "justificativa": "Bullets do método e do resultado.", "consulta": ["caso-safe-guide"], "evidencias": ["impressa em 3d", "eficiente e precisa"] },
-    { "paginas": [8], "assunto": "Figura 5, limitações (ergonomia, calibração), próximos passos e considerações finais", "antes": "conteudo-novo-da-aula", "justificativa": "Bullet do resultado e análise pelas três lentes.", "consulta": ["caso-safe-guide", "caso-analise"], "evidencias": ["calibracao", "complementar"] },
-    { "paginas": [9, 10, 11], "assunto": "Referências e declarações (responsabilidade e uso de ChatGPT na redação)", "antes": "conteudo-novo-da-aula", "justificativa": "Estrutural; as referências citadas na aula aparecem pelo nome do autor.", "consulta": ["caso-safe-guide"], "evidencias": ["kumar"] }
-   ]
-  }
- ]
+  "aula": "m8/negocios/03-economia-inovacao",
+  "data": "2026-12-03",
+  "criterio": "Conferência das três leituras indicadas (HBR, SciELO e High-Tech Strategies) e do artigo do Safe Guide enviado em PDF, bloco por bloco (páginas web) e página por página (PDF), com destinos verificáveis. Sem slides do encontro e sem o enunciado completo da ponderada; só os dois critérios de avaliação foram recebidos. Em 03/12, antes dos slides, chegaram os dois canvas do professor (PDF), conferidos bloco por bloco, e o bloco 'O abismo' levou a duas páginas do High-Tech Strategies sobre o chasm, lidas por inteiro.",
+  "fontes": [
+    {
+      "id": "hbr-2021-ciclo",
+      "url": "https://hbr.org/2021/02/preparing-for-the-next-macroeconomic-cycle-and-its-risks",
+      "escopo": "Carlsson-Szlezak, Swartz e Reeves, Preparing for the Next Macroeconomic Cycle and Its Risks, Harvard Business Review, 12/02/2021. Unidades = 12 blocos do texto (parágrafos e listas), na ordem.",
+      "acesso": "integral",
+      "metodo": "Texto lido no navegador, incluindo as listas (extraídas do DOM). Gráfico 'The Life Cycle of an Economic Expansion' conferido na imagem: lacuna de desemprego por expansão (1961, 1982, 1991, 2001, 2009, 2020), fase jovem acima de zero e velha abaixo.",
+      "totalUnidades": 12,
+      "unidades": [
+        {
+          "paginas": [
+            1
+          ],
+          "assunto": "Introdução: horizontes encurtados pela pandemia e o próximo ciclo inteiro",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Contexto integrado à seção do ciclo.",
+          "consulta": [
+            "ciclo-economico"
+          ],
+          "evidencias": [
+            "expansao"
+          ]
+        },
+        {
+          "paginas": [
+            2
+          ],
+          "assunto": "Ciclo de vida da expansão: fase jovem e velha pelo mercado de trabalho",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Conceito central da seção.",
+          "consulta": [
+            "ciclo-economico"
+          ],
+          "evidencias": [
+            "fase jovem",
+            "fase velha"
+          ]
+        },
+        {
+          "paginas": [
+            3
+          ],
+          "assunto": "Pós-Covid parece velho ainda jovem; 4,5% e 6,3%; gráfico da lacuna",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Números e gráfico usados no exemplo e no loop.",
+          "consulta": [
+            "ciclo-economico"
+          ],
+          "evidencias": [
+            "4,5%",
+            "6,3%",
+            "1961"
+          ]
+        },
+        {
+          "paginas": [
+            4
+          ],
+          "assunto": "A fase velha não é risco em si; o risco vem da longevidade",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Pegadinha da seção.",
+          "consulta": [
+            "ciclo-economico"
+          ],
+          "evidencias": [
+            "longevidade"
+          ]
+        },
+        {
+          "paginas": [
+            5
+          ],
+          "assunto": "Três motores da longevidade: serviços, política monetária e fiscal; fracking 2015",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Seção própria.",
+          "consulta": [
+            "longevidade"
+          ],
+          "evidencias": [
+            "fracking",
+            "politica fiscal"
+          ]
+        },
+        {
+          "paginas": [
+            6
+          ],
+          "assunto": "Riscos de inflação: queda de 30 anos e quatro cenários",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Seção própria com tabela.",
+          "consulta": [
+            "inflacao"
+          ],
+          "evidencias": [
+            "30 anos",
+            "pouso suave",
+            "quebra de regime"
+          ]
+        },
+        {
+          "paginas": [
+            7
+          ],
+          "assunto": "Risco de gerir as expectativas de juros baixos",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Bullet da seção de inflação.",
+          "consulta": [
+            "inflacao"
+          ],
+          "evidencias": [
+            "turbulencia"
+          ]
+        },
+        {
+          "paginas": [
+            8
+          ],
+          "assunto": "Bolhas: risco maior, quatro formas, encerraram dois de três ciclos",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Definição e formas na seção de bolhas.",
+          "consulta": [
+            "bolhas"
+          ],
+          "evidencias": [
+            "valuation",
+            "dois dos tres ciclos"
+          ]
+        },
+        {
+          "paginas": [
+            9
+          ],
+          "assunto": "Quatro escalas de bolha com exemplos",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Figura 1 e pegadinha; a figura cita os exemplos pelo JS.",
+          "consulta": [
+            "bolhas"
+          ],
+          "evidencias": [
+            "juro baixo de 2021"
+          ]
+        },
+        {
+          "paginas": [
+            10
+          ],
+          "assunto": "Choque exógeno × riscos endógenos",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Seção própria.",
+          "consulta": [
+            "choques"
+          ],
+          "evidencias": [
+            "exogeno",
+            "endogenos"
+          ]
+        },
+        {
+          "paginas": [
+            11
+          ],
+          "assunto": "Cinco ações para líderes",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Lista na seção de choques.",
+          "consulta": [
+            "choques"
+          ],
+          "evidencias": [
+            "testes de estresse",
+            "estrategia contraria"
+          ]
+        },
+        {
+          "paginas": [
+            12
+          ],
+          "assunto": "Conclusão: contornos do próximo ciclo",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Recapitulação da seção.",
+          "consulta": [
+            "choques"
+          ],
+          "evidencias": [
+            "contorno"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scielo-2018-smith-schumpeter",
+      "url": "https://www.scielo.br/j/inter/a/DVkwShDFG99PSxN3tjrndcq/?lang=pt",
+      "escopo": "Paiva, Cunha, Souza Junior e Constantino, Inovação e os efeitos sobre a dinâmica de mercado: uma síntese teórica de Smith e Schumpeter, Interações 19(1), 2018. Unidades = 17 blocos do texto integral (resumo, seções 1 a 6), na ordem.",
+      "acesso": "integral",
+      "metodo": "Texto integral da página do SciELO lido no navegador, incluindo as fórmulas da Proposição 1 (extraídas em MathML e reconferidas na conta). As referências não foram verificadas uma a uma.",
+      "totalUnidades": 17,
+      "unidades": [
+        {
+          "paginas": [
+            1
+          ],
+          "assunto": "Resumo: inovação e empresário em Smith e Schumpeter",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Estrutural; a ordem das seções segue o artigo.",
+          "consulta": [
+            "inovacao"
+          ],
+          "evidencias": [
+            "schumpeter"
+          ]
+        },
+        {
+          "paginas": [
+            2
+          ],
+          "assunto": "Introdução: definição de dicionário e objetivo",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Definição em duas camadas.",
+          "consulta": [
+            "inovacao"
+          ],
+          "evidencias": [
+            "dicionario"
+          ]
+        },
+        {
+          "paginas": [
+            3
+          ],
+          "assunto": "Panorama: Schumpeter 1912, Cantillon, lucro do empresário, destruição criativa",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Dividido entre a definição, o empreendedor e a destruição criativa.",
+          "consulta": [
+            "inovacao",
+            "empreendedor",
+            "destruicao-criativa"
+          ],
+          "evidencias": [
+            "1912",
+            "cantillon",
+            "lucro do empresario schumpeteriano"
+          ]
+        },
+        {
+          "paginas": [
+            4
+          ],
+          "assunto": "Concorrência perfeita, custo marginal, competição via preços e a crítica de Schumpeter",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Seção própria com tabela.",
+          "consulta": [
+            "concorrencia"
+          ],
+          "evidencias": [
+            "concorrencia perfeita",
+            "custo marginal",
+            "mankiw"
+          ]
+        },
+        {
+          "paginas": [
+            5
+          ],
+          "assunto": "Smith: divisão do trabalho, progresso técnico, empresário racional, três causas",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Seção própria.",
+          "consulta": [
+            "divisao-trabalho"
+          ],
+          "evidencias": [
+            "1776",
+            "solow",
+            "tres causas"
+          ]
+        },
+        {
+          "paginas": [
+            6
+          ],
+          "assunto": "Inovação nas três causas; ciclos econômicos reais",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Bullet de ciclos reais.",
+          "consulta": [
+            "divisao-trabalho"
+          ],
+          "evidencias": [
+            "ciclos economicos reais"
+          ]
+        },
+        {
+          "paginas": [
+            7
+          ],
+          "assunto": "Proposição 1: produtividade média e marginal sobem",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Fórmula, exemplo numérico e exercício 2.",
+          "consulta": [
+            "divisao-trabalho",
+            "exercicios"
+          ],
+          "evidencias": [
+            "proposicao 1",
+            "(a + δ)"
+          ]
+        },
+        {
+          "paginas": [
+            8
+          ],
+          "assunto": "Fábrica de alfinetes, 18 operações; troca de artesãos por não qualificados",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Desenho de margem e pegadinha.",
+          "consulta": [
+            "divisao-trabalho"
+          ],
+          "evidencias": [
+            "alfinetes",
+            "18 operacoes"
+          ]
+        },
+        {
+          "paginas": [
+            9
+          ],
+          "assunto": "Barreiras externas (Manual de Oslo) e internas",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Seção própria com tabela.",
+          "consulta": [
+            "barreiras"
+          ],
+          "evidencias": [
+            "manual de oslo",
+            "inercia da rotina"
+          ]
+        },
+        {
+          "paginas": [
+            10
+          ],
+          "assunto": "Estratégia após reduzir o custo: baixar preço ou manter e lucrar",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Bullet na destruição criativa, por ser o uso do lucro extra.",
+          "consulta": [
+            "destruicao-criativa"
+          ],
+          "evidencias": [
+            "expulsar concorrentes"
+          ]
+        },
+        {
+          "paginas": [
+            11
+          ],
+          "assunto": "Schumpeter: desenvolvimento descontínuo, fluxo circular, produtor educa o consumidor",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Integrado à destruição criativa.",
+          "consulta": [
+            "destruicao-criativa"
+          ],
+          "evidencias": [
+            "fluxo circular",
+            "educa"
+          ]
+        },
+        {
+          "paginas": [
+            12
+          ],
+          "assunto": "Destruição criadora, novas combinações e a entrada de imitadores",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Definição e Figura 2; novas combinações na seção de inovação.",
+          "consulta": [
+            "destruicao-criativa",
+            "inovacao"
+          ],
+          "evidencias": [
+            "imitadores",
+            "novos mercados"
+          ]
+        },
+        {
+          "paginas": [
+            13
+          ],
+          "assunto": "Efeitos por décadas (DynaTAC 1983) e a parte vista pelo todo",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Desenho de margem e bullets.",
+          "consulta": [
+            "destruicao-criativa"
+          ],
+          "evidencias": [
+            "dynatac",
+            "tempestade"
+          ]
+        },
+        {
+          "paginas": [
+            14
+          ],
+          "assunto": "Empreendedor: exemplos de inovação, banqueiro, motivações, função",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Seção própria; exemplos de empresas na seção de inovação.",
+          "consulta": [
+            "empreendedor",
+            "inovacao"
+          ],
+          "evidencias": [
+            "banqueiro",
+            "reino privado",
+            "netflix"
+          ]
+        },
+        {
+          "paginas": [
+            15
+          ],
+          "assunto": "Brasil: custo de capital, títulos públicos a 13% ao ano",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Seção própria e exercício 3.",
+          "consulta": [
+            "brasil"
+          ],
+          "evidencias": [
+            "spread bancario",
+            "13%"
+          ]
+        },
+        {
+          "paginas": [
+            16
+          ],
+          "assunto": "Cultura empreendedora, escola e cursos de Administração",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Bullet da seção Brasil.",
+          "consulta": [
+            "brasil"
+          ],
+          "evidencias": [
+            "administracao"
+          ]
+        },
+        {
+          "paginas": [
+            17
+          ],
+          "assunto": "Conclusão e limitações (sem distinguir radical e incremental)",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Conclusão na seção Brasil; limitação como pegadinha na seção de inovação.",
+          "consulta": [
+            "brasil",
+            "inovacao"
+          ],
+          "evidencias": [
+            "recessao",
+            "nas limitacoes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hightech-rogers-curva",
+      "url": "https://www.hightechstrategies.com/methods/technology-adoption-lifecycle/innovation-adoption-curve/",
+      "escopo": "High-Tech Strategies, The Innovation-Adoption Curve: adopter-segment profiles. Unidades = 11 blocos do texto, na ordem; o vídeo incorporado fica fora.",
+      "acesso": "integral",
+      "metodo": "Texto lido no navegador. Gráfico da curva (2,5 · 13,5 · 34 · 34 · 16% e curva acumulada) conferido na imagem. O vídeo do Vimeo incorporado na página não foi assistido.",
+      "totalUnidades": 11,
+      "unidades": [
+        {
+          "paginas": [
+            1
+          ],
+          "assunto": "Rogers 1962; inovação percebida como nova",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Definição na seção de difusão e na de inovação.",
+          "consulta": [
+            "difusao",
+            "inovacao"
+          ],
+          "evidencias": [
+            "1962",
+            "percebido como novo"
+          ]
+        },
+        {
+          "paginas": [
+            2
+          ],
+          "assunto": "Três lições, mais de 6.000 pesquisas, adaptações para tecnologia",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Bullets da seção de difusão.",
+          "consulta": [
+            "difusao"
+          ],
+          "evidencias": [
+            "6.000",
+            "tecnologia"
+          ]
+        },
+        {
+          "paginas": [
+            3
+          ],
+          "assunto": "Quem muda é a inovação, não a pessoa",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Definição de reinvenção.",
+          "consulta": [
+            "atributos"
+          ],
+          "evidencias": [
+            "quem muda nao e a pessoa"
+          ]
+        },
+        {
+          "paginas": [
+            4
+          ],
+          "assunto": "Cinco qualidades: vantagem relativa, compatibilidade, complexidade, experimentabilidade, observabilidade",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Seção própria.",
+          "consulta": [
+            "atributos"
+          ],
+          "evidencias": [
+            "vantagem relativa",
+            "observabilidade"
+          ]
+        },
+        {
+          "paginas": [
+            5
+          ],
+          "assunto": "49% a 87% da variação; usar para achar fraquezas",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Definição e bullet final.",
+          "consulta": [
+            "atributos"
+          ],
+          "evidencias": [
+            "49% a 87%"
+          ]
+        },
+        {
+          "paginas": [
+            6
+          ],
+          "assunto": "Reinvenção com usuários (exemplo dos jogos)",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Bullet da seção de atributos.",
+          "consulta": [
+            "atributos"
+          ],
+          "evidencias": [
+            "jogos"
+          ]
+        },
+        {
+          "paginas": [
+            7
+          ],
+          "assunto": "Redes entre pares, exceção dos early adopters, oito ensaios com líderes de opinião",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Seção própria; artigo como gatilho na seção de segmentos.",
+          "consulta": [
+            "redes",
+            "segmentos"
+          ],
+          "evidencias": [
+            "oito ensaios",
+            "artigo cientifico"
+          ]
+        },
+        {
+          "paginas": [
+            8
+          ],
+          "assunto": "Cinco segmentos, estáticos",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Definição e pegadinha.",
+          "consulta": [
+            "segmentos"
+          ],
+          "evidencias": [
+            "fixos"
+          ]
+        },
+        {
+          "paginas": [
+            9
+          ],
+          "assunto": "Perfil de cada segmento",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Tabela da seção.",
+          "consulta": [
+            "segmentos"
+          ],
+          "evidencias": [
+            "certificacao",
+            "lucro sustentado"
+          ]
+        },
+        {
+          "paginas": [
+            10
+          ],
+          "assunto": "Transição imprecisa; adoção real bagunçada e emocional",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Pegadinhas da seção de difusão.",
+          "consulta": [
+            "difusao"
+          ],
+          "evidencias": [
+            "baguncada"
+          ]
+        },
+        {
+          "paginas": [
+            11
+          ],
+          "assunto": "Saber a fatia já adotada; a mesma pessoa varia por área; questionário não identifica",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Bullets e pegadinha.",
+          "consulta": [
+            "difusao",
+            "segmentos"
+          ],
+          "evidencias": [
+            "fatia que ja adotou",
+            "questionario"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hightech-chasm",
+      "url": "https://www.hightechstrategies.com/crossing-the-chasm-summary/",
+      "escopo": "High-Tech Strategies: Technology Adoption Lifecycle (https://www.hightechstrategies.com/technology-adoption-lifecycle/, blocos 1 a 5) e Crossing the Chasm Summary (blocos 6 a 12). Complemento para o bloco 'O abismo' do canvas 3.",
+      "acesso": "integral",
+      "metodo": "Texto das duas páginas lido no navegador. O livro de Moore e a análise de Rogers citada ('It's Not a Chasm; It's a Continuum') não foram lidos; a aula cita só o título dela.",
+      "totalUnidades": 12,
+      "unidades": [
+        {
+          "paginas": [
+            1
+          ],
+          "assunto": "Origem: Rogers e o milho híbrido; RMI renomeia os grupos em 1989",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Conteúdo integrado à seção indicada.",
+          "consulta": [
+            "abismo"
+          ],
+          "evidencias": [
+            "regis mckenna",
+            "1989"
+          ]
+        },
+        {
+          "paginas": [
+            2
+          ],
+          "assunto": "Sequência previsível; servir o mercado todo de uma vez atrasa a adoção",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Conteúdo integrado à seção indicada.",
+          "consulta": [
+            "abismo"
+          ],
+          "evidencias": [
+            "um segmento de cada vez"
+          ]
+        },
+        {
+          "paginas": [
+            3
+          ],
+          "assunto": "Chasm só quando a inovação impõe aprendizado; refinamento passa suave",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Conteúdo integrado à seção indicada.",
+          "consulta": [
+            "abismo"
+          ],
+          "evidencias": [
+            "mudanca de comportamento",
+            "refinamento"
+          ]
+        },
+        {
+          "paginas": [
+            4
+          ],
+          "assunto": "Redução de risco; o segundo a chegar pode vencer sem ser melhor",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Conteúdo integrado à seção indicada.",
+          "consulta": [
+            "abismo"
+          ],
+          "evidencias": [
+            "tecnicamente melhor"
+          ]
+        },
+        {
+          "paginas": [
+            5
+          ],
+          "assunto": "Doença do early adopter; reinvenção de baixo risco; compram o que dá segurança",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Conteúdo integrado à seção indicada.",
+          "consulta": [
+            "abismo"
+          ],
+          "evidencias": [
+            "doenca do early adopter",
+            "seguras"
+          ]
+        },
+        {
+          "paginas": [
+            6
+          ],
+          "assunto": "James e Schirtzinger criaram o conceito; Moore o popularizou",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Conteúdo integrado à seção indicada.",
+          "consulta": [
+            "abismo"
+          ],
+          "evidencias": [
+            "schirtzinger",
+            "moore"
+          ]
+        },
+        {
+          "paginas": [
+            7
+          ],
+          "assunto": "Chasm como adaptação da difusão; trabalhar a curva da esquerda para a direita",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Conteúdo integrado à seção indicada.",
+          "consulta": [
+            "abismo",
+            "difusao"
+          ],
+          "evidencias": [
+            "curva de rogers"
+          ]
+        },
+        {
+          "paginas": [
+            8
+          ],
+          "assunto": "O buraco por valores diferentes; mudar foco de tecnologia para pessoas e seis frentes",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Conteúdo integrado à seção indicada.",
+          "consulta": [
+            "abismo"
+          ],
+          "evidencias": [
+            "proposta de valor",
+            "distribuicao",
+            "posicionamento"
+          ]
+        },
+        {
+          "paginas": [
+            9
+          ],
+          "assunto": "Psicografia: intangíveis e referências; milho em Iowa (1957) e cinco segmentos",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Conteúdo integrado à seção indicada.",
+          "consulta": [
+            "abismo",
+            "segmentos"
+          ],
+          "evidencias": [
+            "13,5%",
+            "referencia de early adopter"
+          ]
+        },
+        {
+          "paginas": [
+            10
+          ],
+          "assunto": "Fraqueza 1: contínua e descontínua; depende de quanto o público aprende",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Conteúdo integrado à seção indicada.",
+          "consulta": [
+            "abismo"
+          ],
+          "evidencias": [
+            "inovacao descontinua",
+            "aprendem coisas novas com mais dificuldade"
+          ]
+        },
+        {
+          "paginas": [
+            11
+          ],
+          "assunto": "Fraqueza 2: early adopters variados; subsídio (solar); referências que repelem",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Conteúdo integrado à seção indicada.",
+          "consulta": [
+            "abismo"
+          ],
+          "evidencias": [
+            "energia solar",
+            "nem convence outro early adopter"
+          ]
+        },
+        {
+          "paginas": [
+            12
+          ],
+          "assunto": "Fraqueza 3: Dia D, produto completo para um nicho; não responde a alocação de recursos",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Conteúdo integrado à seção indicada.",
+          "consulta": [
+            "abismo"
+          ],
+          "evidencias": [
+            "dia d",
+            "produto completo",
+            "produto de hoje"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safe-guide-2026",
+      "url": "https://doi.org/10.5281/zenodo.19830323",
+      "escopo": "Almeida, Sousa, Ramos, Oliveira e Lima, Safe Guide: dispositivo para auxiliar deficientes visuais com obstáculos suspensos, Fatec Zona Leste em Revista v. 3, n. 2, e321345, 2026 (8º EnGeTec). 11 páginas do PDF enviado pela dona.",
+      "acesso": "integral",
+      "metodo": "Texto das 11 páginas extraído (pdftotext) e lido; figuras 1 a 5 extraídas e conferidas na imagem (Figura 1 IBGE, Figura 2 Alesp, Figura 3 foto, Figuras 4 e 5 fotos do protótipo). Divergências da fonte: 'a partir de 60 cm' (p. 3) × 'na distância de 60 cm' (p. 7), sinalizada; nomes citados no texto diferem das referências (Lin, Leen e Chiang × Lin, Lee e Chiang; Negrini × Negrine), não usados na aula.",
+      "totalUnidades": 11,
+      "unidades": [
+        {
+          "paginas": [
+            1
+          ],
+          "assunto": "Resumo, autores, evento e palavras-chave",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Definição da seção do caso.",
+          "consulta": [
+            "caso-safe-guide"
+          ],
+          "evidencias": [
+            "engetec",
+            "fatec zona leste"
+          ]
+        },
+        {
+          "paginas": [
+            2
+          ],
+          "assunto": "Introdução: deficiência socialmente criada, Figura 1 (IBGE), obstáculos de Riazi e Manduchi",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Tabela do IBGE e bullet do modelo social.",
+          "consulta": [
+            "caso-safe-guide"
+          ],
+          "evidencias": [
+            "socialmente criado",
+            "31,4%"
+          ]
+        },
+        {
+          "paginas": [
+            3
+          ],
+          "assunto": "Bengala, alertas vibratórios, wearables; o Safe Guide (ESP8266, ultrassônico, buzzer, 60 cm); definição de deficiência visual",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Definição e bullets.",
+          "consulta": [
+            "caso-safe-guide"
+          ],
+          "evidencias": [
+            "buzzer",
+            "baixa visao"
+          ]
+        },
+        {
+          "paginas": [
+            4
+          ],
+          "assunto": "Figura 2 (Alesp), bengala abaixo da cintura, LBI e descompasso com a prática",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Desenho de margem e bullets.",
+          "consulta": [
+            "caso-safe-guide"
+          ],
+          "evidencias": [
+            "1.203.353",
+            "piso tatil"
+          ]
+        },
+        {
+          "paginas": [
+            5
+          ],
+          "assunto": "Wearables com visão computacional; sensores e eco; aprendizado de máquina; luz",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Bullet do sensor; visão computacional e aprendizado de máquina ficam fora por não mudarem a análise.",
+          "consulta": [
+            "caso-safe-guide"
+          ],
+          "evidencias": [
+            "tempo do eco",
+            "no sol e no escuro"
+          ]
+        },
+        {
+          "paginas": [
+            6
+          ],
+          "assunto": "ESP8266: comunidade, nuvem, deep sleep; ergonomia, usabilidade, feedback tátil; método bibliográfico",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Bullets do caso.",
+          "consulta": [
+            "caso-safe-guide"
+          ],
+          "evidencias": [
+            "deep sleep",
+            "norman",
+            "pesquisa bibliografica"
+          ]
+        },
+        {
+          "paginas": [
+            7
+          ],
+          "assunto": "Prototipagem iterativa, troca do microcontrolador, Figura 4, capa em impressão 3D, resultados a 60 cm",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Bullets do método e do resultado.",
+          "consulta": [
+            "caso-safe-guide"
+          ],
+          "evidencias": [
+            "impressa em 3d",
+            "eficiente e precisa"
+          ]
+        },
+        {
+          "paginas": [
+            8
+          ],
+          "assunto": "Figura 5, limitações (ergonomia, calibração), próximos passos e considerações finais",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Bullet do resultado e análise pelas três lentes.",
+          "consulta": [
+            "caso-safe-guide",
+            "caso-analise"
+          ],
+          "evidencias": [
+            "calibracao",
+            "complementar"
+          ]
+        },
+        {
+          "paginas": [
+            9,
+            10,
+            11
+          ],
+          "assunto": "Referências e declarações (responsabilidade e uso de ChatGPT na redação)",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Estrutural; as referências citadas na aula aparecem pelo nome do autor.",
+          "consulta": [
+            "caso-safe-guide"
+          ],
+          "evidencias": [
+            "kumar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "canvas-2-leitura-critica",
+      "url": "notas/canvas-2-leitura-critica-safe-guide.pdf",
+      "escopo": "Canvas · Leitura crítica do Safe Guide, PDF de 1 página do professor (03/12/2026). Unidades = 5 blocos.",
+      "acesso": "integral",
+      "metodo": "Página lida na imagem (o PDF não tem texto extraível). Os números das perguntas A e B remetem a uma lista que não foi recebida.",
+      "totalUnidades": 5,
+      "unidades": [
+        {
+          "paginas": [
+            1
+          ],
+          "assunto": "Cabeçalho e rodapé: grupo, pitch de 1min30, sem dados reais de pacientes",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Conteúdo integrado à seção indicada.",
+          "consulta": [
+            "atividades"
+          ],
+          "evidencias": [
+            "1min30",
+            "dados reais de pacientes"
+          ]
+        },
+        {
+          "paginas": [
+            2
+          ],
+          "assunto": "Pergunta A nº ___: resposta pelo projeto citando página ou trecho",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Conteúdo integrado à seção indicada.",
+          "consulta": [
+            "atividades",
+            "caso-safe-guide"
+          ],
+          "evidencias": [
+            "perguntas a e b",
+            "p. 7"
+          ]
+        },
+        {
+          "paginas": [
+            3
+          ],
+          "assunto": "Pergunta B nº ___",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Conteúdo integrado à seção indicada.",
+          "consulta": [
+            "atividades"
+          ],
+          "evidencias": [
+            "lista que ainda nao recebemos"
+          ]
+        },
+        {
+          "paginas": [
+            4
+          ],
+          "assunto": "Crítica aos autores: o que falta no artigo?",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Conteúdo integrado à seção indicada.",
+          "consulta": [
+            "atividades"
+          ],
+          "evidencias": [
+            "critica aos autores"
+          ]
+        },
+        {
+          "paginas": [
+            5
+          ],
+          "assunto": "Proposta para o projeto: a crítica vale para nós? o que muda na sprint?",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Conteúdo integrado à seção indicada.",
+          "consulta": [
+            "atividades"
+          ],
+          "evidencias": [
+            "vale para nos"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "canvas-3-abismo",
+      "url": "notas/canvas-3-atravessar-o-abismo.pdf",
+      "escopo": "Canvas: atravessar o abismo, do piloto na FMUSP até a maioria inicial, PDF de 1 página do professor (03/12/2026). Unidades = cabeçalho e 6 blocos.",
+      "acesso": "integral",
+      "metodo": "Texto extraído e página conferida na imagem.",
+      "totalUnidades": 7,
+      "unidades": [
+        {
+          "paginas": [
+            1
+          ],
+          "assunto": "Cabeçalho: do piloto na FMUSP até a maioria inicial; grupos 1 a 6",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Conteúdo integrado à seção indicada.",
+          "consulta": [
+            "atividades"
+          ],
+          "evidencias": [
+            "piloto na fmusp"
+          ]
+        },
+        {
+          "paginas": [
+            2
+          ],
+          "assunto": "Bloco 1 · Destruição criativa: o que substitui, que nova combinação",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Conteúdo integrado à seção indicada.",
+          "consulta": [
+            "atividades",
+            "inovacao"
+          ],
+          "evidencias": [
+            "que nova combinacao",
+            "novas combinacoes"
+          ]
+        },
+        {
+          "paginas": [
+            3
+          ],
+          "assunto": "Bloco 2 · Mapa de adoção: inovadores, adotantes iniciais, maioria inicial, sem pacientes",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Conteúdo integrado à seção indicada.",
+          "consulta": [
+            "atividades",
+            "segmentos"
+          ],
+          "evidencias": [
+            "adotantes iniciais",
+            "nunca pacientes"
+          ]
+        },
+        {
+          "paginas": [
+            4
+          ],
+          "assunto": "Bloco 3 · Cinco atributos, nota de 1 a 5, circular o mais fraco (simplicidade, testabilidade)",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Conteúdo integrado à seção indicada.",
+          "consulta": [
+            "atributos",
+            "atividades"
+          ],
+          "evidencias": [
+            "simplicidade",
+            "testabilidade",
+            "nota de 1 a 5"
+          ]
+        },
+        {
+          "paginas": [
+            5
+          ],
+          "assunto": "Bloco 4 · O abismo: o que a maioria inicial exige que o piloto não exige",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Conteúdo integrado à seção indicada.",
+          "consulta": [
+            "abismo",
+            "atividades"
+          ],
+          "evidencias": [
+            "abismo",
+            "o abismo: o que a maioria inicial exige"
+          ]
+        },
+        {
+          "paginas": [
+            6
+          ],
+          "assunto": "Bloco 5 · O ciclo: Selic a 13,75% a.a., fonte de recursos (Finep, FAPESP, edital, FMUSP, cliente)",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Conteúdo integrado à seção indicada.",
+          "consulta": [
+            "brasil",
+            "atividades"
+          ],
+          "evidencias": [
+            "13,75%",
+            "fapesp",
+            "cliente pagante"
+          ]
+        },
+        {
+          "paginas": [
+            7
+          ],
+          "assunto": "Bloco 6 · Decisão da sprint: mudança concreta no atributo mais fraco",
+          "antes": "conteudo-novo-da-aula",
+          "justificativa": "Conteúdo integrado à seção indicada.",
+          "consulta": [
+            "atividades"
+          ],
+          "evidencias": [
+            "atributo melhorado"
+          ]
+        }
+      ]
+    }
+  ]
 }

@@ -10,9 +10,13 @@ export const cartoes = [
   ['O que é destruição criativa?', 'O processo que revoluciona a economia por dentro: o inovador ganha lucro extra, é imitado, o lucro se dilui, os obsoletos saem e a economia chega a um equilíbrio num patamar superior.', 'destruicao-criativa'],
   ['Quem é o empreendedor em Cantillon e em Schumpeter?', 'Cantillon: quem assume o risco de produzir sem saber se vende. Schumpeter: quem realiza novas combinações; é uma função, não um cargo.', 'empreendedor'],
   ['Por que, segundo o artigo do SciELO, se inova pouco no Brasil?', 'Custo de capital alto, título público rendendo cerca de 13% ao ano sem risco (custo de oportunidade) e falta de cultura empreendedora.', 'brasil'],
-  ['Quais os cinco atributos de Rogers?', 'Vantagem relativa, compatibilidade, complexidade, experimentabilidade e observabilidade. Explicam de 49% a 87% da variação na adoção.', 'atributos'],
+  ['Com a Selic a 13,75%, por que fomento costuma vencer empréstimo para um protótipo?', 'O empréstimo parte de 13,75% ao ano mais spread e se devolve mesmo se der errado; o fomento por edital não se devolve, custa proposta e prestação de contas.', 'brasil'],
+  ['Quais os cinco atributos de Rogers?', 'Vantagem relativa, compatibilidade, simplicidade, testabilidade e observabilidade (Rogers diz complexidade e experimentabilidade). Explicam de 49% a 87% da variação na adoção.', 'atributos'],
   ['Quais os cinco segmentos de adotantes e suas fatias?', 'Inovadores 2,5%, early adopters 13,5%, maioria inicial 34%, maioria tardia 34% e retardatários 16%.', 'segmentos'],
   ['O que espalha a adoção, segundo Rogers?', 'A conversa entre pares de confiança. Propaganda espalha informação; líderes de opinião convencem.', 'redes'],
+  ['O que é o abismo e onde ele fica?', 'O buraco entre o mercado inicial (inovadores e early adopters) e o mercado principal, que começa na maioria inicial. Os dois valorizam coisas diferentes: vantagem de um lado, segurança do outro.', 'abismo'],
+  ['Toda inovação tem abismo?', 'Não. Só a descontínua, que impõe aprendizado ou mudança de comportamento. E o grau depende do público: o que é fácil para um grupo pode ser descontínuo para outro.', 'abismo'],
+  ['O que a maioria inicial exige que um piloto não exige?', 'Produto completo (suporte, manual, conserto), funcionar sem a equipe do projeto, evidência contada por pares e preço com quem paga.', 'abismo'],
 ];
 
 export const cola = [
@@ -25,7 +29,9 @@ export const cola = [
   ['Proposição 1', 'g(L) = (A + δ)L^α: média e marginal sobem', 'divisao-trabalho'],
   ['Destruição criativa', 'inova → lucro extra → imitadores → dilui → patamar superior', 'destruicao-criativa'],
   ['Brasil', 'custo de capital + Tesouro a 13% + pouca cultura empreendedora', 'brasil'],
-  ['Rogers', 'vantagem, compatibilidade, complexidade, experimentação, observação', 'atributos'],
+  ['Rogers', 'vantagem, compatibilidade, simplicidade, testabilidade, observabilidade', 'atributos'],
   ['Segmentos', '2,5 · 13,5 · 34 · 34 · 16 (%)', 'segmentos'],
+  ['Abismo', 'early adopters | maioria inicial; só em inovação descontínua; atravessa com produto completo', 'abismo'],
+  ['Financiar com Selic 13,75%', 'fomento ou parceria antes; cliente pagante depois do abismo', 'brasil'],
   ['Safe Guide', 'colar ultrassônico, obstáculo suspenso a 60 cm, sem teste com usuários', 'caso-safe-guide'],
 ];
